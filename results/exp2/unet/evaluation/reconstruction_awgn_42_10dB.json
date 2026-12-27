@@ -1,0 +1,12 @@
+{
+  "ordered_sample_ids": [
+    "Chunk2/1693574297.198",
+    "Chunk2/1693574300.535",
+    "Chunk2/1693574304.707",
+    "Chunk2/1693574308.044"
+  ],
+  "rows": [
+    "original RGB",
+    "reconstructed RGB"
+  ]
+}

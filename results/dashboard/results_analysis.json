@@ -1,0 +1,92 @@
+{
+  "status": "analyzed",
+  "metrics_files": [
+    "C:\\Users\\User\\PycharmProjects\\Underwater_Communication_JSCC\\results\\smoke\\analyzer_yaml_eval\\metrics.csv",
+    "C:\\Users\\User\\PycharmProjects\\Underwater_Communication_JSCC\\results\\smoke\\exp0_evaluation\\metrics.csv",
+    "C:\\Users\\User\\PycharmProjects\\Underwater_Communication_JSCC\\results\\smoke\\exp1_channel_comparison\\metrics.csv",
+    "C:\\Users\\User\\PycharmProjects\\Underwater_Communication_JSCC\\results\\smoke\\exp2_channel_mismatch\\metrics.csv"
+  ],
+  "row_count": 95,
+  "figures": [
+    "psnr_vs_snr.png",
+    "ssim_vs_snr.png",
+    "psnr_vs_channel_uses.png",
+    "delay_spread_vs_psnr.png",
+    "doppler_spread_vs_psnr.png",
+    "channel_mismatch_heatmap.png"
+  ],
+  "semantic_results_available": false,
+  "sensitivity": {
+    "row_count": 95,
+    "paper_result_eligible": false,
+    "importance": {
+      "status": "calculated",
+      "ranking": [
+        {
+          "parameter": "rms_delay_spread_s_derived",
+          "standardized_coefficient": -0.36824635185478816,
+          "importance": 0.36824635185478816,
+          "direction": "PSNR decreases"
+        },
+        {
+          "parameter": "maximum_doppler_hz_derived",
+          "standardized_coefficient": -0.09895749755783413,
+          "importance": 0.09895749755783413,
+          "direction": "PSNR decreases"
+        },
+        {
+          "parameter": "snr_db",
+          "standardized_coefficient": 0.02677110066399472,
+          "importance": 0.02677110066399472,
+          "direction": "PSNR increases"
+        }
+      ],
+      "r_squared": 0.1465437716427983,
+      "row_count": 95,
+      "origin": "synthetic_smoke_calculated",
+      "method": "absolute standardized multivariable OLS coefficient",
+      "limitations": "Associative ranking only. Correlated sweep variables, model family, profile categories and small sample sizes can change the ordering; it is not a causal attribution.",
+      "paper_result_eligible": false,
+      "warning": "All available rows are synthetic smoke results; do not report the ranking as research evidence."
+    },
+    "available_metrics": [
+      "model",
+      "model_family",
+      "checkpoint",
+      "baseline_label",
+      "train_channel",
+      "train_channel_profile",
+      "train_channel_parameter_origin",
+      "train_snr_db",
+      "training_seed",
+      "eval_profile",
+      "eval_profile_parameter_origin",
+      "eval_mode",
+      "snr_db",
+      "speed_mps",
+      "channel_uses",
+      "evaluation_seed",
+      "shared_realization_policy",
+      "num_images",
+      "synthetic",
+      "paper_result_eligible",
+      "delay_ms",
+      "delay_symbols",
+      "relative_path_amplitudes",
+      "symbol_rate",
+      "carrier_hz",
+      "mse_mean",
+      "mse_std",
+      "psnr_mean_db",
+      "psnr_std_db",
+      "ssim_mean",
+      "ssim_std",
+      "source_metrics_file",
+      "rms_delay_spread_s_derived",
+      "maximum_doppler_hz_derived",
+      "psnr_ci95_halfwidth_db"
+    ],
+    "semantic_metric_available": false
+  },
+  "paper_result_eligible_rows": 0
+}

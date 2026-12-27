@@ -1,0 +1,40 @@
+{
+  "metrics_rows": 10,
+  "per_frame_rows": 240,
+  "test_sample_ids": [
+    "Chunk2/1693574297.198",
+    "Chunk2/1693574300.535",
+    "Chunk2/1693574304.707",
+    "Chunk2/1693574308.044",
+    "Chunk2/1693574312.216",
+    "Chunk2/1693574315.554",
+    "Chunk2/1693574319.726",
+    "Chunk2/1693574323.063",
+    "Chunk2/1693574327.235",
+    "Chunk2/1693574330.572",
+    "Chunk2/1693574334.744",
+    "Chunk2/1693574338.082",
+    "Chunk2/1693574342.254",
+    "Chunk2/1693574345.591",
+    "Chunk2/1693574349.763",
+    "Chunk2/1693574353.100",
+    "Chunk2/1693574357.272",
+    "Chunk2/1693574360.610",
+    "Chunk2/1693574364.782",
+    "Chunk2/1693574368.119",
+    "Chunk2/1693574372.291",
+    "Chunk2/1693574375.628",
+    "Chunk2/1693574379.800",
+    "Chunk2/1693574383.138"
+  ],
+  "identity": {
+    "type": "SUBPIPE_RANGE_SAMPLE",
+    "manifest_sha256": "59691aede6ec842dccfff22124504bbf2ecdaf0e0bd6ab43aaecba5276fd21e1",
+    "label_mapping_sha256": "dcff2c8e799de3e6d9b774571417ed31e42674549f4aedec16ee11ee001b2870"
+  },
+  "paired_noise_seed": 29437,
+  "checkpoints": {
+    "results/exp1/k512/seed44/image/best.pt": "b584cc7c259fa1585404b1cc8f895fc0ab72811ffeda338f413c6e1c7e4e2c46",
+    "results/exp1/k512/seed44/semantic/best.pt": "37c0f710db0173ff39d4c672084087ffa1f7082de1fa9efb8c401666f09f124e"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "recorded_at_utc": "2026-11-20T07:56:16.337450+00:00",
+  "python": "3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:29:05) [MSC v.1942 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "pytorch": "2.15.0+cpu",
+  "numpy": "2.5.5",
+  "pillow": "13.0.0",
+  "matplotlib": "3.11.2",
+  "cuda_available": false,
+  "cuda_version": null,
+  "cudnn_version": null,
+  "gpu_names": [],
+  "git_commit": null,
+  "command": "evaluate.py --checkpoint A0_AWGN=results\\smoke\\exp0_awgn\\best.pt --checkpoint A1_MULTIPATH=results\\smoke\\exp1_channel_comparison\\checkpoints\\A1_multipath_seed42\\best.pt --synthetic --synthetic-count 4 --profiles configs\\exp1_profiles.json --snrs 0,5,10,15,20 --batch 2 --plot-kind exp1 --out-dir results\\smoke\\exp1_channel_comparison",
+  "working_directory": "C:\\Users\\User\\PycharmProjects\\Underwater_Communication_JSCC",
+  "pid": 7564
+}

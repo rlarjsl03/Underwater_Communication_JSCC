@@ -1,0 +1,66 @@
+{
+  "experiment_name": "EXP-1 Model A1 multipath-trained",
+  "baseline_label": "Simplified DeepJSCC Baseline",
+  "model": {
+    "class": "ConvDeepJSCC",
+    "image_resolution": [
+      128,
+      128
+    ],
+    "channel_uses_complex": 1024
+  },
+  "data": {
+    "dataset": "synthetic_smoke_only",
+    "data_root": "data/SUIM/train_val/images",
+    "synthetic": true,
+    "synthetic_results_must_not_be_reported": true,
+    "split_record": "split_manifest.json"
+  },
+  "training": {
+    "epochs": 2,
+    "batch_size": 2,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "seed": 42,
+    "deterministic_algorithms": true,
+    "best_model_criterion": "minimum validation MSE",
+    "validation_channel_seed": 42000,
+    "device": "cpu"
+  },
+  "channel": {
+    "model": "differentiable_complex_baseband",
+    "symbol_rate_symbols_per_s": 2000.0,
+    "carrier_hz": 12000.0,
+    "sound_speed_mps": 1500.0,
+    "delay_symbols": [
+      0,
+      8,
+      24
+    ],
+    "delay_ms": [
+      0.0,
+      4.0,
+      12.0
+    ],
+    "relative_path_amplitudes": [
+      1.0,
+      0.55,
+      0.3
+    ],
+    "noise_reference": "post-multipath finite-frame signal power",
+    "noise_generation": "complex Gaussian draw normalized per frame to exact measured SNR; normalization weakly couples finite-frame noise samples",
+    "limitations": [
+      "not a complete underwater acoustic modem",
+      "no pulse shaping, synchronization, equalization, or cross-frame ISI",
+      "no path loss or link budget",
+      "residual Doppler is narrowband phase drift without wideband time scaling"
+    ],
+    "training_mode": "random_phase_multipath",
+    "training_snr_db": 10.0,
+    "residual_speed_mps": 0.0
+  },
+  "input_config": "configs\\exp1_a1_multipath.json",
+  "command": "train.py --config configs\\exp1_a1_multipath.json --synthetic --synthetic-count 8 --epochs 2 --batch 2 --max-images 8 --out results\\smoke\\exp1_channel_comparison\\checkpoints\\A1_multipath_seed42",
+  "created_at_utc": "2026-11-20T07:56:00.264358+00:00"
+}

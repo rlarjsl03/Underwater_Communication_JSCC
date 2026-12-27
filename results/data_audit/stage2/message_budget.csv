@@ -1,0 +1,10 @@
+priority,message,representation_bytes,unit,cadence_s,cadence_basis,archive_cam0_frame_interval_s,archive_cadence_provenance,provenance,limitations,cadence_provenance,native_sensor_cadence_s,native_sensor_cadence_provenance,channel_uses,assumed_symbol_rate_sps,payload_duration_s
+P1,Cam0 compressed file,316506.0,bytes,4.171000003814697,locally audited Cam0 frames,0.03299999237060547,DATASET_METADATA,DERIVED,Local audit sample cadence and archive cadence are distinct,,,,,,
+P1,Native RGB8,12330240.0,bytes,4.171000003814697,locally audited Cam0 frames,0.03299999237060547,DATASET_METADATA,DERIVED,Local audit sample cadence and archive cadence are distinct,,,,,,
+P3,PNG reference label,14662.0,bytes,,,,,DERIVED,Local audit sample cadence and archive cadence are distinct,,,,,,
+P0,Chunk2/Depth,12,bytes,0.033374786376953125,SUBPIPE_CAMERA_ALIGNED_INTERPOLATION,,,ASSUMED,"Timestamp64 + float32 per field. Cadence is that of exported rows; native sensor sampling, headers, and FEC are outside this estimate.",DERIVED,,UNAVAILABLE,,,
+P0,Chunk2/Altitude,28,bytes,0.033374786376953125,SUBPIPE_CAMERA_ALIGNED_INTERPOLATION,,,ASSUMED,"Timestamp64 + float32 per field. Cadence is that of exported rows; native sensor sampling, headers, and FEC are outside this estimate.",DERIVED,,UNAVAILABLE,,,
+P0,Chunk2/EstimatedState,76,bytes,0.033374786376953125,SUBPIPE_CAMERA_ALIGNED_INTERPOLATION,,,ASSUMED,"Timestamp64 + float32 per field. Cadence is that of exported rows; native sensor sampling, headers, and FEC are outside this estimate.",DERIVED,,UNAVAILABLE,,,
+P1,128×128 RGB float32 model input,196608,bytes,,,,,CONTROLLED,,,,,,,
+P2,"Semantic feature [64,16,16] float32",65536,bytes,,,,,CONTROLLED,,,,,,,
+P2,Encoded packet [k] complex64 buffer,8192,bytes,,,,,ASSUMED,"Buffer bytes are in-memory I/Q. Duration excludes transport, pilot, guard and filter overhead.",,,,1024,2000.0,0.512

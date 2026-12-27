@@ -1,0 +1,17 @@
+{
+  "epoch": 22,
+  "train_loss": 0.0028269543561717154,
+  "val_images": 23,
+  "val_loss": 0.007604307090134725,
+  "val_background_iou": 0.7520946860313416,
+  "val_pipeline_iou": 0.05670219287276268,
+  "val_miou": 0.4043984394520521,
+  "val_valid_pixels": 376832,
+  "val_pipeline_gt_pixels": 79775,
+  "val_pipeline_union_pixels": 97580,
+  "val_pipeline_pred_pixels": 23338,
+  "val_psnr_db": 22.61716892408288,
+  "val_ssim": 0.8131019576736118,
+  "val_mean_tx_power": 1.0000000233235566,
+  "val_forward_ms_per_image": 4.14960434579331
+}

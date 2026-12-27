@@ -1,0 +1,25 @@
+scope: SYNTHETIC TEST
+profiles:
+  matched:
+    kind: synthetic
+    provenance: SYNTHETIC
+    channel_scope: SYNTHETIC LEGACY ASSUMPTIONS
+    mode: random_phase_multipath
+    symbol_rate_sps: 2000
+    acoustic_options:
+      carrier_hz: 12000
+      symbol_rate: 2000
+      delays_ms: [0, 4, 12]
+      relative_amplitudes: [1.0, 0.55, 0.30]
+  test:
+    kind: synthetic
+    provenance: SYNTHETIC
+    channel_scope: SYNTHETIC SHIFT ASSUMPTIONS
+    mode: residual_doppler
+    speed_mps: 0.1
+    symbol_rate_sps: 2000
+    acoustic_options:
+      carrier_hz: 12000
+      symbol_rate: 2000
+      delays_ms: [0, 3, 20]
+      relative_amplitudes: [0.7, 1.0, 0.35]

@@ -1,0 +1,48 @@
+{
+  "created_at_utc": "2026-11-27T20:21:08.134489+00:00",
+  "python": "3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:29:05) [MSC v.1942 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "command": "analyze.py uwa --channel .cache/uwa_data/black.mat --noise .cache/uwa_data/black_noise.mat --out-dir results/parameter_analyzer/black --noise-samples 65536",
+  "working_directory": "C:\\Users\\User\\PycharmProjects\\Underwater_Communication_JSCC",
+  "inputs": {
+    "channel": {
+      "path": "C:\\Users\\User\\PycharmProjects\\Underwater_Communication_JSCC\\.cache\\uwa_data\\black.mat",
+      "size_bytes": 161710585,
+      "checksum_md5": "16307b935cac01d02902e04a265f08cd"
+    },
+    "noise": {
+      "path": "C:\\Users\\User\\PycharmProjects\\Underwater_Communication_JSCC\\.cache\\uwa_data\\black_noise.mat",
+      "size_bytes": 104793,
+      "checksum_md5": "75f955908bfa7bf3261b0f855e8b0bbe"
+    }
+  },
+  "settings": {
+    "max_snapshots": null,
+    "noise_floor_policy": {
+      "lower_quantile": 0.25,
+      "noise_margin_db": 6.0,
+      "peak_relative_limit_db": -30.0
+    },
+    "noise_sample_count": 65536
+  },
+  "dependencies": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "h5py": "3.16.0",
+    "matplotlib": "3.11.2",
+    "uwa-channels": "0.10.0"
+  },
+  "random_seeds": {
+    "bootstrap": 42,
+    "noisegen": 42,
+    "experiment_defaults": [
+      42,
+      43,
+      44
+    ]
+  },
+  "data_version": {
+    "zenodo_doi": "10.5281/zenodo.21287414",
+    "file_format_version": 1.0
+  }
+}

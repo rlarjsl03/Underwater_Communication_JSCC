@@ -1,0 +1,5 @@
+kind: awgn
+provenance: CONTROLLED
+channel_scope: CONTROLLED BASEBAND AWGN
+symbol_rate_sps: 2000
+snr_definition: Exact finite-frame receive-side mean complex signal/noise power ratio

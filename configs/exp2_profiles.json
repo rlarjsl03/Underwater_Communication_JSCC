@@ -1,0 +1,62 @@
+{
+  "purpose": "EXP-2 training/test channel mismatch evaluation",
+  "initial_values_are_measured": false,
+  "notes": [
+    "All profiles are controlled diagnostic assumptions, not field measurements.",
+    "matched_multipath uses the same distribution configured for Model A1 training.",
+    "delay_mismatch and gain_mismatch vary one factor at a time.",
+    "Residual Doppler is narrowband phase drift and excludes wideband time scaling."
+  ],
+  "profiles": [
+    {
+      "name": "awgn",
+      "mode": "awgn",
+      "delays_ms": [0.0, 4.0, 12.0],
+      "relative_amplitudes": [1.0, 0.55, 0.3],
+      "symbol_rate": 2000.0,
+      "carrier_hz": 12000.0,
+      "sound_speed_mps": 1500.0,
+      "speed_mps": 0.0
+    },
+    {
+      "name": "matched_multipath",
+      "mode": "random_phase_multipath",
+      "delays_ms": [0.0, 4.0, 12.0],
+      "relative_amplitudes": [1.0, 0.55, 0.3],
+      "symbol_rate": 2000.0,
+      "carrier_hz": 12000.0,
+      "sound_speed_mps": 1500.0,
+      "speed_mps": 0.0
+    },
+    {
+      "name": "delay_mismatch",
+      "mode": "random_phase_multipath",
+      "delays_ms": [0.0, 4.0, 20.0],
+      "relative_amplitudes": [1.0, 0.55, 0.3],
+      "symbol_rate": 2000.0,
+      "carrier_hz": 12000.0,
+      "sound_speed_mps": 1500.0,
+      "speed_mps": 0.0
+    },
+    {
+      "name": "gain_mismatch",
+      "mode": "random_phase_multipath",
+      "delays_ms": [0.0, 4.0, 12.0],
+      "relative_amplitudes": [1.0, 0.35, 0.15],
+      "symbol_rate": 2000.0,
+      "carrier_hz": 12000.0,
+      "sound_speed_mps": 1500.0,
+      "speed_mps": 0.0
+    },
+    {
+      "name": "residual_doppler_phase_drift",
+      "mode": "residual_doppler",
+      "delays_ms": [0.0, 4.0, 12.0],
+      "relative_amplitudes": [1.0, 0.55, 0.3],
+      "symbol_rate": 2000.0,
+      "carrier_hz": 12000.0,
+      "sound_speed_mps": 1500.0,
+      "speed_mps": 1.0
+    }
+  ]
+}

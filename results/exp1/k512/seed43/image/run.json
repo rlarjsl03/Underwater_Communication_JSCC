@@ -1,0 +1,35 @@
+{
+  "command": [
+    "C:\\Users\\User\\PycharmProjects\\Underwater_Communication_JSCC\\.venv\\Scripts\\python.exe",
+    "scripts/train_jscc.py",
+    "--config",
+    "results/repetitions/seed43/exp1_awgn_k512.yaml",
+    "--model",
+    "image"
+  ],
+  "start_utc": "2026-12-22T14:41:23.091352+00:00",
+  "working_directory": "C:\\Users\\User\\PycharmProjects\\Underwater_Communication_JSCC",
+  "environment": {
+    "python": "3.14.6",
+    "python_executable": "C:\\Users\\User\\PycharmProjects\\Underwater_Communication_JSCC\\.venv\\Scripts\\python.exe",
+    "versions": {
+      "torch": "2.15.0",
+      "numpy": "2.5.5",
+      "pillow": "13.0.0",
+      "scipy": "1.18.1",
+      "pyyaml": "6.0.4",
+      "h5py": "3.16.0",
+      "uwa-channels": "0.10.0",
+      "streamlit": "1.67.0"
+    },
+    "os": "Windows-11-10.0.26300-SP0",
+    "torch_cuda": null,
+    "cuda_available": false,
+    "device": "cpu",
+    "gpu": null,
+    "torch_cpu_threads": 4
+  },
+  "status": "DONE",
+  "exit_code": 0,
+  "end_utc": "2026-12-22T14:41:47.296689+00:00"
+}

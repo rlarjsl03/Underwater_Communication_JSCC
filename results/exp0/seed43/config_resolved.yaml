@@ -1,0 +1,29 @@
+dataset:
+  root: data/SubPipe-sample
+  manifest: results/data_audit/split_manifest.csv
+  label_mapping: results/data_audit/label_mapping.json
+  type: SUBPIPE_RANGE_SAMPLE
+  augment: true
+output_root: results/exp0/seed43
+seed: 43
+device: auto
+cpu_threads: 4
+workers: 0
+batch_size: 8
+epochs: 24
+learning_rate: 0.002
+foreground_weight: 2.0
+resolved_run:
+  kind: clean
+  k: 0
+  dataset:
+    type: SUBPIPE_RANGE_SAMPLE
+    manifest_sha256: 59691aede6ec842dccfff22124504bbf2ecdaf0e0bd6ab43aaecba5276fd21e1
+    label_mapping_sha256: dcff2c8e799de3e6d9b774571417ed31e42674549f4aedec16ee11ee001b2870
+  seed: 43
+  train_snr_db: null
+  channel: null
+  clean_checkpoint_sha256: null
+validation_channel: null
+device_used: cpu
+selection: maximum global validation pipeline IoU, then lower task loss

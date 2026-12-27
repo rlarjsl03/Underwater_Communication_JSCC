@@ -1,0 +1,346 @@
+schema_version: 1
+created_at_utc: '2026-11-27T20:21:08.085507+00:00'
+data:
+  train_val_images: data/SUIM/train_val/images
+  official_test_images: data/SUIM/TEST/images
+  split_policy: fixed manifest; SubPipe uses chunk/mission groups; SUIM TEST never
+    trains
+reproducibility:
+  seeds:
+  - 42
+  - 43
+  - 44
+  deterministic: true
+  same_test_images_and_channel_realizations: true
+  minimum_independent_training_seeds_for_report: 3
+automatic_sweeps:
+  snr_db:
+  - 0
+  - 5
+  - 10
+  - 15
+  - 20
+  channel_uses:
+  - 1024
+  - 2048
+  - 4096
+  test_profiles:
+  - awgn
+  - nominal_approximation
+  - delay_mismatch_p95
+  - doppler_phase_drift_heuristic
+  training_seeds:
+  - 42
+  - 43
+  - 44
+  policy: SNR/profile sweeps share each checkpoint; channel-use values require separate
+    models and are exported as independent training YAML files.
+exp0:
+  status: ready
+  train:
+    experiment_name: EXP-0 Basic AWGN validation
+    data_root: data/SUIM/train_val/images
+    splits: splits
+    synthetic: false
+    mode: awgn
+    snr: 10.0
+    speed: 0.0
+    k: 1024
+    delays_ms:
+    - 0.0
+    - 0.2
+    - 0.4
+    - 0.5
+    amps:
+    - 1.0
+    - 0.20910127602292217
+    - 0.10685784448104299
+    - 0.07118416230202874
+    symbol_rate: 10000.0
+    carrier_hz: 18000.0
+    sound_speed: 1500.0
+    channel_profile_name: awgn_baseline_with_shared_physical_metadata
+    channel_parameter_origin: mixed_metadata_and_controlled_assumption
+    epochs: 30
+    batch: 8
+    lr: 0.001
+    weight_decay: 0.0
+    seed: 42
+    val_channel_seed: 42000
+    deterministic: true
+    out: results/exp0_awgn
+exp1:
+  status: ready
+  enabled_train_channels:
+  - awgn
+  - acoustic
+  train_runs:
+  - experiment_name: EXP-1 A0 AWGN-trained
+    data_root: data/SUIM/train_val/images
+    splits: splits
+    synthetic: false
+    mode: awgn
+    snr: 10.0
+    speed: 0.0
+    k: 1024
+    delays_ms:
+    - 0.0
+    - 0.2
+    - 0.4
+    - 0.5
+    amps:
+    - 1.0
+    - 0.20910127602292217
+    - 0.10685784448104299
+    - 0.07118416230202874
+    symbol_rate: 10000.0
+    carrier_hz: 18000.0
+    sound_speed: 1500.0
+    channel_profile_name: awgn_baseline_with_shared_physical_metadata
+    channel_parameter_origin: mixed_metadata_and_controlled_assumption
+    epochs: 30
+    batch: 8
+    lr: 0.001
+    weight_decay: 0.0
+    seed: 42
+    val_channel_seed: 42000
+    deterministic: true
+    out: results/exp1/checkpoints/A0_awgn_seed42
+  - experiment_name: EXP-1 A1 acoustic-trained
+    data_root: data/SUIM/train_val/images
+    splits: splits
+    synthetic: false
+    mode: random_phase_multipath
+    snr: 10.0
+    speed: 0.0
+    k: 1024
+    delays_ms:
+    - 0.0
+    - 0.2
+    - 0.4
+    - 0.5
+    amps:
+    - 1.0
+    - 0.20910127602292217
+    - 0.10685784448104299
+    - 0.07118416230202874
+    symbol_rate: 10000.0
+    carrier_hz: 18000.0
+    sound_speed: 1500.0
+    channel_profile_name: measured_nominal_training_approximation
+    channel_parameter_origin: measured_calculated
+    epochs: 30
+    batch: 8
+    lr: 0.001
+    weight_decay: 0.0
+    seed: 42
+    val_channel_seed: 42000
+    deterministic: true
+    out: results/exp1/checkpoints/A1_acoustic_seed42
+  test_profiles:
+    purpose: EXP-1/2 starter evaluation from measured statistics
+    initial_values_are_measured: true
+    profiles_are_exact_measured_replay: false
+    notes:
+    - These profiles are differentiable approximations for the starter.
+    - Use experiment.measured_replay and official replay for exact measured-channel
+      evaluation.
+    - SNR remains a controlled post-channel sweep.
+    profiles:
+    - name: awgn
+      mode: awgn
+      delays_ms:
+      - 0.0
+      - 0.2
+      - 0.4
+      - 0.5
+      relative_amplitudes:
+      - 1.0
+      - 0.20910127602292217
+      - 0.10685784448104299
+      - 0.07118416230202874
+      symbol_rate: 10000.0
+      carrier_hz: 18000.0
+      sound_speed_mps: 1500.0
+      speed_mps: 0.0
+      parameter_origin: controlled_assumption_with_shared_metadata
+    - name: nominal_approximation
+      mode: random_phase_multipath
+      delays_ms:
+      - 0.0
+      - 0.2
+      - 0.4
+      - 0.5
+      relative_amplitudes:
+      - 1.0
+      - 0.20910127602292217
+      - 0.10685784448104299
+      - 0.07118416230202874
+      symbol_rate: 10000.0
+      carrier_hz: 18000.0
+      sound_speed_mps: 1500.0
+      speed_mps: 0.0
+      parameter_origin: measured_calculated_approximation
+    - name: delay_mismatch_p95
+      mode: random_phase_multipath
+      delays_ms:
+      - 0.0
+      - 0.2
+      - 0.4
+      - 0.6
+      relative_amplitudes:
+      - 1.0
+      - 0.20910127602292217
+      - 0.10685784448104299
+      - 0.07118416230202874
+      symbol_rate: 10000.0
+      carrier_hz: 18000.0
+      sound_speed_mps: 1500.0
+      speed_mps: 0.0
+      parameter_origin: measured_calculated_controlled_mismatch
+    - name: doppler_phase_drift_heuristic
+      mode: residual_doppler
+      delays_ms:
+      - 0.0
+      - 0.2
+      - 0.4
+      - 0.5
+      relative_amplitudes:
+      - 1.0
+      - 0.20910127602292217
+      - 0.10685784448104299
+      - 0.07118416230202874
+      symbol_rate: 10000.0
+      carrier_hz: 18000.0
+      sound_speed_mps: 1500.0
+      speed_mps: 0.24362091148316026
+      parameter_origin: measured_calculated_approximation
+      approximation_note: speed=Bd*c/fc is only an effective narrowband phase-drift
+        mapping; it is not measured platform speed.
+  metrics:
+  - PSNR
+  - SSIM
+exp2:
+  status: ready
+  train_channels:
+  - awgn
+  - acoustic
+  enabled_test_profiles:
+  - awgn
+  - nominal_approximation
+  - delay_mismatch_p95
+  - doppler_phase_drift_heuristic
+  test_profiles:
+    purpose: EXP-1/2 starter evaluation from measured statistics
+    initial_values_are_measured: true
+    profiles_are_exact_measured_replay: false
+    notes:
+    - These profiles are differentiable approximations for the starter.
+    - Use experiment.measured_replay and official replay for exact measured-channel
+      evaluation.
+    - SNR remains a controlled post-channel sweep.
+    profiles:
+    - name: awgn
+      mode: awgn
+      delays_ms:
+      - 0.0
+      - 0.2
+      - 0.4
+      - 0.5
+      relative_amplitudes:
+      - 1.0
+      - 0.20910127602292217
+      - 0.10685784448104299
+      - 0.07118416230202874
+      symbol_rate: 10000.0
+      carrier_hz: 18000.0
+      sound_speed_mps: 1500.0
+      speed_mps: 0.0
+      parameter_origin: controlled_assumption_with_shared_metadata
+    - name: nominal_approximation
+      mode: random_phase_multipath
+      delays_ms:
+      - 0.0
+      - 0.2
+      - 0.4
+      - 0.5
+      relative_amplitudes:
+      - 1.0
+      - 0.20910127602292217
+      - 0.10685784448104299
+      - 0.07118416230202874
+      symbol_rate: 10000.0
+      carrier_hz: 18000.0
+      sound_speed_mps: 1500.0
+      speed_mps: 0.0
+      parameter_origin: measured_calculated_approximation
+    - name: delay_mismatch_p95
+      mode: random_phase_multipath
+      delays_ms:
+      - 0.0
+      - 0.2
+      - 0.4
+      - 0.6
+      relative_amplitudes:
+      - 1.0
+      - 0.20910127602292217
+      - 0.10685784448104299
+      - 0.07118416230202874
+      symbol_rate: 10000.0
+      carrier_hz: 18000.0
+      sound_speed_mps: 1500.0
+      speed_mps: 0.0
+      parameter_origin: measured_calculated_controlled_mismatch
+    - name: doppler_phase_drift_heuristic
+      mode: residual_doppler
+      delays_ms:
+      - 0.0
+      - 0.2
+      - 0.4
+      - 0.5
+      relative_amplitudes:
+      - 1.0
+      - 0.20910127602292217
+      - 0.10685784448104299
+      - 0.07118416230202874
+      symbol_rate: 10000.0
+      carrier_hz: 18000.0
+      sound_speed_mps: 1500.0
+      speed_mps: 0.24362091148316026
+      parameter_origin: measured_calculated_approximation
+      approximation_note: speed=Bd*c/fc is only an effective narrowband phase-drift
+        mapping; it is not measured platform speed.
+  metrics:
+  - PSNR_drop_dB
+  - SSIM_drop
+  - standard_deviation
+  - confidence_interval
+exp3:
+  status: interface_only_waiting_for_team_b
+  feature_contract:
+    input_shape:
+    - batch
+    - 64
+    - 16
+    - 16
+    codec: src.feature_codec.FeatureJSCCCodec
+    complex_channel_uses: 1024
+  required_external_components:
+  - semantic_encoder
+  - task_head
+  - task_metric_definition
+  mIoU_result: null
+  policy: Do not generate semantic performance until team-B components and labels
+    are supplied.
+commands:
+  exp0: python train.py --config results/parameter_analyzer/black/configs/exp0.yaml
+  exp1_a0: python train.py --config results/parameter_analyzer/black/configs/exp1_a0_awgn.yaml
+  exp1_a1: python train.py --config results/parameter_analyzer/black/configs/exp1_a1_acoustic.yaml
+  exp1_evaluate: python evaluate.py --checkpoint A0=results/exp1/checkpoints/A0_awgn_seed42/best.pt
+    --checkpoint A1=results/exp1/checkpoints/A1_acoustic_seed42/best.pt --profiles
+    results/parameter_analyzer/black/configs/exp2_profiles.yaml --snrs 0,5,10,15,20
+    --plot-kind exp1 --out-dir results/exp1/evaluation
+  exp2_evaluate: python evaluate.py --checkpoint A0=results/exp1/checkpoints/A0_awgn_seed42/best.pt
+    --checkpoint A1=results/exp1/checkpoints/A1_acoustic_seed42/best.pt --profiles
+    results/parameter_analyzer/black/configs/exp2_profiles.yaml --snrs 0,5,10,15,20
+    --plot-kind exp2 --out-dir results/exp2

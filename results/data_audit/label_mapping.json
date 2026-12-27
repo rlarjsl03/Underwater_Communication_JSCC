@@ -1,0 +1,20 @@
+{
+  "raw_to_train": {
+    "0": 0,
+    "1": 1,
+    "8388608": 1
+  },
+  "class_names": [
+    "background",
+    "pipeline"
+  ],
+  "pipeline_index": 1,
+  "ignore_index": 255,
+  "observed_pixel_counts": {
+    "0": 411476649,
+    "1": 79242474,
+    "8388608": 2490477
+  },
+  "encoding": "Palette/gray use the raw integer index. RGB uses the packed 0xRRGGBB integer.",
+  "provenance": "DERIVED"
+}

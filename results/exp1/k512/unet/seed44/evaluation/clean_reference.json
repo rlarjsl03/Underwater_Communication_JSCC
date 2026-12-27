@@ -1,0 +1,15 @@
+{
+  "images": 24,
+  "loss": 0.47092728813489276,
+  "background_iou": 0.9138837456703186,
+  "pipeline_iou": 0.6661429405212402,
+  "miou": 0.7900133430957794,
+  "valid_pixels": 393216,
+  "pipeline_gt_pixels": 67458,
+  "pipeline_union_pixels": 86555,
+  "pipeline_pred_pixels": 76755,
+  "psnr_db": null,
+  "ssim": null,
+  "mean_tx_power": null,
+  "forward_ms_per_image": 1.5128374992248912
+}

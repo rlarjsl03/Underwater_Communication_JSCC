@@ -1,0 +1,71 @@
+{
+  "dataset_type": "SUBPIPE_RANGE_SAMPLE",
+  "training_seed": 43,
+  "sample_ids": [
+    "Chunk2/1693574007.671",
+    "Chunk2/1693574116.139",
+    "Chunk2/1693574006.003",
+    "Chunk2/1693574105.293",
+    "Chunk2/1693574108.630",
+    "Chunk2/1693574123.649",
+    "Chunk2/1693574077.758",
+    "Chunk2/1693574182.055"
+  ],
+  "noise_seed": 3201,
+  "input_shape": [
+    8,
+    3,
+    128,
+    128
+  ],
+  "feature_shape": [
+    8,
+    64,
+    16,
+    16
+  ],
+  "complex_symbol_shape": [
+    8,
+    1024
+  ],
+  "received_feature_shape": [
+    8,
+    64,
+    16,
+    16
+  ],
+  "logit_shape": [
+    8,
+    2,
+    128,
+    128
+  ],
+  "loss_ce_plus_dice": 4.512942790985107,
+  "gradient_l2": {
+    "semantic_encoder": 12.816277503967285,
+    "codec_analysis": 41.869815826416016,
+    "codec_synthesis": 13.982015609741211,
+    "segmentation_head": 10.069183349609375,
+    "transmit_symbols": 0.2612546980381012
+  },
+  "tx_power_per_frame": [
+    0.9999999403953552,
+    1.0,
+    1.0000001192092896,
+    1.0,
+    1.0,
+    0.9999999403953552,
+    1.0,
+    1.000000238418579
+  ],
+  "effective_snr_db_per_frame": [
+    10.000000953674316,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    9.999999046325684
+  ]
+}

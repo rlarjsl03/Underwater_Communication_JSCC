@@ -1,0 +1,17 @@
+{
+  "sample_ids": [
+    "Chunk2/1693574297.198",
+    "Chunk2/1693574342.254",
+    "Chunk2/1693574383.138"
+  ],
+  "selection": "first, middle and last test index in manifest order",
+  "columns": [
+    "Original RGB",
+    "Label overlay",
+    "M0 prediction",
+    "M1 reconstruction\nAWGN 10 dB",
+    "M1 task prediction"
+  ],
+  "test_snr_db": 10.0,
+  "noise_seed": 29437
+}

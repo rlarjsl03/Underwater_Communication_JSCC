@@ -1,0 +1,7 @@
+{
+  "checkpoint_sha256": "29174ab785c36c92926307d35973358af0e785faf58099525ea15b333a61f722",
+  "best_epoch": 20,
+  "epochs_run": 24,
+  "train_images": 71,
+  "val_images": 23
+}

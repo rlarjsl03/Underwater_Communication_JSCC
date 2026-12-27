@@ -1,0 +1,2 @@
+model,dataset_type,train_seed,k,images,loss,background_iou,pipeline_iou,miou,valid_pixels,pipeline_gt_pixels,pipeline_union_pixels,pipeline_pred_pixels,psnr_db,ssim,mean_tx_power,forward_ms_per_image
+clean,SUBPIPE_RANGE_SAMPLE,42,0,24,0.47938241561253864,0.9126263856887817,0.6643058657646179,0.7884661257266998,393216,67458,87258,77766,,,,0.6706624941822762

@@ -1,0 +1,25 @@
+window,guard_policy,k,hypothetical_occupied_bandwidth_hz,passband_hz,hypothetical_rrc_rolloff,hypothetical_passband_sample_rate_hz,payload_s,guard_symbols,minimum_delay_guard_symbols,surrogate_delay_symbols,payload_plus_guard_s,band_fits,sample_rate_fits,guard_fits,record_window_fits,packet_to_coherence_ratio,provenance,candidate_fits
+train,train_selected_guard,512,2500.0,"[16750.0, 19250.0]",0.25,96000.0,0.256,2,2,2,0.257,True,True,True,True,2.6666666666666665,ASSUMED,True
+train,train_selected_guard,1024,2500.0,"[16750.0, 19250.0]",0.25,96000.0,0.512,2,2,2,0.513,True,True,True,True,5.333333333333333,ASSUMED,True
+train,train_selected_guard,2048,2500.0,"[16750.0, 19250.0]",0.25,96000.0,1.024,2,2,2,1.025,True,True,True,True,10.666666666666666,ASSUMED,True
+train,post_audit_envelope_guard,512,2500.0,"[16750.0, 19250.0]",0.25,96000.0,0.256,3,2,2,0.2575,True,True,True,True,2.6666666666666665,ASSUMED,True
+train,post_audit_envelope_guard,1024,2500.0,"[16750.0, 19250.0]",0.25,96000.0,0.512,3,2,2,0.5135,True,True,True,True,5.333333333333333,ASSUMED,True
+train,post_audit_envelope_guard,2048,2500.0,"[16750.0, 19250.0]",0.25,96000.0,1.024,3,2,2,1.0255,True,True,True,True,10.666666666666666,ASSUMED,True
+val,train_selected_guard,512,2500.0,"[16750.0, 19250.0]",0.25,96000.0,0.256,2,3,3,0.257,True,True,False,True,3.2,ASSUMED,False
+val,train_selected_guard,1024,2500.0,"[16750.0, 19250.0]",0.25,96000.0,0.512,2,3,3,0.513,True,True,False,True,6.4,ASSUMED,False
+val,train_selected_guard,2048,2500.0,"[16750.0, 19250.0]",0.25,96000.0,1.024,2,3,3,1.025,True,True,False,True,12.8,ASSUMED,False
+val,post_audit_envelope_guard,512,2500.0,"[16750.0, 19250.0]",0.25,96000.0,0.256,3,3,3,0.2575,True,True,True,True,3.2,ASSUMED,True
+val,post_audit_envelope_guard,1024,2500.0,"[16750.0, 19250.0]",0.25,96000.0,0.512,3,3,3,0.5135,True,True,True,True,6.4,ASSUMED,True
+val,post_audit_envelope_guard,2048,2500.0,"[16750.0, 19250.0]",0.25,96000.0,1.024,3,3,3,1.0255,True,True,True,True,12.8,ASSUMED,True
+matched,train_selected_guard,512,2500.0,"[16750.0, 19250.0]",0.25,96000.0,0.256,2,3,3,0.257,True,True,False,True,2.6666666666666665,ASSUMED,False
+matched,train_selected_guard,1024,2500.0,"[16750.0, 19250.0]",0.25,96000.0,0.512,2,3,3,0.513,True,True,False,True,5.333333333333333,ASSUMED,False
+matched,train_selected_guard,2048,2500.0,"[16750.0, 19250.0]",0.25,96000.0,1.024,2,3,3,1.025,True,True,False,True,10.666666666666666,ASSUMED,False
+matched,post_audit_envelope_guard,512,2500.0,"[16750.0, 19250.0]",0.25,96000.0,0.256,3,3,3,0.2575,True,True,True,True,2.6666666666666665,ASSUMED,True
+matched,post_audit_envelope_guard,1024,2500.0,"[16750.0, 19250.0]",0.25,96000.0,0.512,3,3,3,0.5135,True,True,True,True,5.333333333333333,ASSUMED,True
+matched,post_audit_envelope_guard,2048,2500.0,"[16750.0, 19250.0]",0.25,96000.0,1.024,3,3,3,1.0255,True,True,True,True,10.666666666666666,ASSUMED,True
+test,train_selected_guard,512,2500.0,"[16750.0, 19250.0]",0.25,96000.0,0.256,2,2,1,0.257,True,True,True,True,0.46376811594202894,ASSUMED,True
+test,train_selected_guard,1024,2500.0,"[16750.0, 19250.0]",0.25,96000.0,0.512,2,2,1,0.513,True,True,True,True,0.9275362318840579,ASSUMED,True
+test,train_selected_guard,2048,2500.0,"[16750.0, 19250.0]",0.25,96000.0,1.024,2,2,1,1.025,True,True,True,True,1.8550724637681157,ASSUMED,True
+test,post_audit_envelope_guard,512,2500.0,"[16750.0, 19250.0]",0.25,96000.0,0.256,3,2,1,0.2575,True,True,True,True,0.46376811594202894,ASSUMED,True
+test,post_audit_envelope_guard,1024,2500.0,"[16750.0, 19250.0]",0.25,96000.0,0.512,3,2,1,0.5135,True,True,True,True,0.9275362318840579,ASSUMED,True
+test,post_audit_envelope_guard,2048,2500.0,"[16750.0, 19250.0]",0.25,96000.0,1.024,3,2,1,1.0255,True,True,True,True,1.8550724637681157,ASSUMED,True

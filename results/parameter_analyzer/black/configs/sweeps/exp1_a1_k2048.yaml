@@ -1,0 +1,31 @@
+experiment_name: EXP-1 A1 acoustic-trained / k=2048
+data_root: data/SUIM/train_val/images
+splits: splits
+synthetic: false
+mode: random_phase_multipath
+snr: 10.0
+speed: 0.0
+k: 2048
+delays_ms:
+- 0.0
+- 0.2
+- 0.4
+- 0.5
+amps:
+- 1.0
+- 0.20910127602292217
+- 0.10685784448104299
+- 0.07118416230202874
+symbol_rate: 10000.0
+carrier_hz: 18000.0
+sound_speed: 1500.0
+channel_profile_name: measured_nominal_training_approximation
+channel_parameter_origin: measured_calculated
+epochs: 30
+batch: 8
+lr: 0.001
+weight_decay: 0.0
+seed: 42
+val_channel_seed: 42000
+deterministic: true
+out: results/channel_use_sweep/exp1_a1_k2048_seed42

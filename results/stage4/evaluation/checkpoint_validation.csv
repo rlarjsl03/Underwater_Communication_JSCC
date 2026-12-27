@@ -1,0 +1,7 @@
+seed,model,best_epoch,train_images,val_images,val_loss,val_pipeline_iou,criterion,checkpoint_sha256,path
+42,clean,23,71,23,0.32013884834621265,0.7812687754631042,max_validation_pipeline_iou_then_min_task_loss,f433569141ce350e524086cce05885e764a549f775cd9d3ab74fdcf411d6d387,results/stage4/seed42/clean/best.pt
+42,image,24,71,23,0.007377566283811693,0.0331876277923584,min_validation_mse,b2ad6f6a6f9c54313b56d56d13bbbd5a5d9b1bbf61c44475cb3fa9f4c7c9f682,results/stage4/seed42/image/best.pt
+43,clean,24,71,23,0.3504413884619008,0.7642707824707031,max_validation_pipeline_iou_then_min_task_loss,f3accca5de7a164a3fa1fddad32d5bdecdc72dce4e15e78f69adce9fb14c8887,results/stage4/seed43/clean/best.pt
+43,image,24,71,23,0.007426520708300497,0.02860121801495552,min_validation_mse,2b5dc3530024f81f8e3e4c8376bcf81fbfb23914da4cd367c10dbc391838c43b,results/stage4/seed43/image/best.pt
+44,clean,16,71,23,0.35104332799496857,0.765491783618927,max_validation_pipeline_iou_then_min_task_loss,ab8f0dfed713cdbb0aeb2704e4fe2037755cb6b7ef3a1a2beb23e93deba95936,results/stage4/seed44/clean/best.pt
+44,image,23,71,23,0.007432457788482956,0.07767963409423828,min_validation_mse,230a0a0760aed8c8a89ae8972c1915e4e2a767225925018011c90b6cf5bba510,results/stage4/seed44/image/best.pt

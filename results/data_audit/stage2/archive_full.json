@@ -1,0 +1,127 @@
+{
+  "doi": "10.5281/zenodo.12666132",
+  "dataset_version": "3.0.1",
+  "source_url": "https://zenodo.org/record/12666132/files/SubPipe.zip",
+  "provenance": "DATASET_METADATA",
+  "archive_bytes": 28011923314,
+  "archive_entry_count": 102801,
+  "range_bytes_requested": 14517774,
+  "zip_members_extracted": 0,
+  "chunks": [
+    {
+      "archive_group": "Chunk0",
+      "cam0_count": 16200,
+      "pipeline_label_count": 0,
+      "exact_stem_pair_count": 0,
+      "label_without_exact_cam0": 0,
+      "cam0_first_timestamp": "1693572852.904",
+      "cam0_last_timestamp": "1693573393.542",
+      "cam0_span_s": 540.638,
+      "cam0_median_interval_ms": 33,
+      "cam0_file_bytes_total": 3993092111,
+      "cam0_file_bytes_per_s_over_archive_span": 7385888.729612051,
+      "exact_pair_registry_sha256": null,
+      "telemetry_entries": [
+        "SubPipe/DATA/Chunk0/Altitude.csv",
+        "SubPipe/DATA/Chunk0/Depth.csv",
+        "SubPipe/DATA/Chunk0/EstimatedState.csv",
+        "SubPipe/DATA/Chunk0/Pressure.csv",
+        "SubPipe/DATA/Chunk0/Temperature.csv",
+        "SubPipe/DATA/Chunk0/WaterVelocity.csv"
+      ],
+      "provenance": "DATASET_METADATA"
+    },
+    {
+      "archive_group": "Chunk1",
+      "cam0_count": 16200,
+      "pipeline_label_count": 0,
+      "exact_stem_pair_count": 0,
+      "label_without_exact_cam0": 0,
+      "cam0_first_timestamp": "1693573393.576",
+      "cam0_last_timestamp": "1693573934.214",
+      "cam0_span_s": 540.638,
+      "cam0_median_interval_ms": 33,
+      "cam0_file_bytes_total": 4841056924,
+      "cam0_file_bytes_per_s_over_archive_span": 8954340.841746233,
+      "exact_pair_registry_sha256": null,
+      "telemetry_entries": [
+        "SubPipe/DATA/Chunk1/Altitude.csv",
+        "SubPipe/DATA/Chunk1/Depth.csv",
+        "SubPipe/DATA/Chunk1/EstimatedState.csv",
+        "SubPipe/DATA/Chunk1/Pressure.csv",
+        "SubPipe/DATA/Chunk1/Temperature.csv",
+        "SubPipe/DATA/Chunk1/WaterVelocity.csv"
+      ],
+      "provenance": "DATASET_METADATA"
+    },
+    {
+      "archive_group": "Chunk2",
+      "cam0_count": 16170,
+      "pipeline_label_count": 647,
+      "exact_stem_pair_count": 560,
+      "label_without_exact_cam0": 87,
+      "cam0_first_timestamp": "1693573934.247",
+      "cam0_last_timestamp": "1693574473.884",
+      "cam0_span_s": 539.637,
+      "cam0_median_interval_ms": 33,
+      "cam0_file_bytes_total": 4977894307,
+      "cam0_file_bytes_per_s_over_archive_span": 9224523.720575128,
+      "exact_pair_registry_sha256": "d8d9b2b70f598b350e5fb4e54e467b259a36f1d33c8431afe86fc0916b66fd82",
+      "telemetry_entries": [
+        "SubPipe/DATA/Chunk2/Altitude.csv",
+        "SubPipe/DATA/Chunk2/Depth.csv",
+        "SubPipe/DATA/Chunk2/EstimatedState.csv",
+        "SubPipe/DATA/Chunk2/Pressure.csv",
+        "SubPipe/DATA/Chunk2/Temperature.csv",
+        "SubPipe/DATA/Chunk2/WaterVelocity.csv"
+      ],
+      "provenance": "DATASET_METADATA"
+    },
+    {
+      "archive_group": "Chunk3",
+      "cam0_count": 16170,
+      "pipeline_label_count": 0,
+      "exact_stem_pair_count": 0,
+      "label_without_exact_cam0": 0,
+      "cam0_first_timestamp": "1693574473.917",
+      "cam0_last_timestamp": "1693575013.554",
+      "cam0_span_s": 539.637,
+      "cam0_median_interval_ms": 33,
+      "cam0_file_bytes_total": 4500770284,
+      "cam0_file_bytes_per_s_over_archive_span": 8340366.364797077,
+      "exact_pair_registry_sha256": null,
+      "telemetry_entries": [
+        "SubPipe/DATA/Chunk3/Altitude.csv",
+        "SubPipe/DATA/Chunk3/Depth.csv",
+        "SubPipe/DATA/Chunk3/EstimatedState.csv",
+        "SubPipe/DATA/Chunk3/Pressure.csv",
+        "SubPipe/DATA/Chunk3/Temperature.csv",
+        "SubPipe/DATA/Chunk3/WaterVelocity.csv"
+      ],
+      "provenance": "DATASET_METADATA"
+    },
+    {
+      "archive_group": "Chunk4",
+      "cam0_count": 13059,
+      "pipeline_label_count": 0,
+      "exact_stem_pair_count": 0,
+      "label_without_exact_cam0": 0,
+      "cam0_first_timestamp": "1693575013.587",
+      "cam0_last_timestamp": "1693575449.395",
+      "cam0_span_s": 435.808,
+      "cam0_median_interval_ms": 33.0,
+      "cam0_file_bytes_total": 3783462749,
+      "cam0_file_bytes_per_s_over_archive_span": 8681489.896927087,
+      "exact_pair_registry_sha256": null,
+      "telemetry_entries": [
+        "SubPipe/DATA/Chunk4/Altitude.csv",
+        "SubPipe/DATA/Chunk4/Depth.csv",
+        "SubPipe/DATA/Chunk4/EstimatedState.csv",
+        "SubPipe/DATA/Chunk4/Pressure.csv",
+        "SubPipe/DATA/Chunk4/Temperature.csv",
+        "SubPipe/DATA/Chunk4/WaterVelocity.csv"
+      ],
+      "provenance": "DATASET_METADATA"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+band,low_hz,high_hz,band_integrated_power,mean_psd_in_band,power_unit,realization_seed,sample_count,provenance
+fitted_noise_model,11750.0,24250.0,0.8241869582165878,6.593495665732703e-05,normalized variance,42,65536,DERIVED
+declared_acoustic_passband,11750.0,24250.0,0.8241869582165878,6.593495665732703e-05,normalized variance,42,65536,DERIVED
+hypothetical_occupied_signal_band,16750.0,19250.0,0.1446461901596619,5.785847606386476e-05,normalized variance,42,65536,DERIVED

@@ -1,0 +1,16 @@
+status: interface_only_waiting_for_team_b
+feature_contract:
+  input_shape:
+  - batch
+  - 64
+  - 16
+  - 16
+  codec: src.feature_codec.FeatureJSCCCodec
+  complex_channel_uses: 1024
+required_external_components:
+- semantic_encoder
+- task_head
+- task_metric_definition
+mIoU_result: null
+policy: Do not generate semantic performance until team-B components and labels are
+  supplied.

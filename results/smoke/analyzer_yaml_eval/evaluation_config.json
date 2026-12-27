@@ -1,0 +1,16 @@
+{
+  "command": "evaluate.py --checkpoint SMOKE=results/smoke/analyzer_yaml/best.pt --synthetic --synthetic-count 2 --max-images 2 --profiles results/parameter_analyzer/black/configs/exp2_profiles.yaml --snrs 10 --out-dir results/smoke/analyzer_yaml_eval --plot-kind exp2",
+  "device": "cpu",
+  "test_dataset": "synthetic_smoke_only",
+  "test_root": "data/SUIM/TEST/images",
+  "snrs_db": [
+    10.0
+  ],
+  "evaluation_seed": 2026,
+  "strict_comparability": true,
+  "checkpoint_paths": [
+    "C:\\Users\\User\\PycharmProjects\\Underwater_Communication_JSCC\\results\\smoke\\analyzer_yaml\\best.pt"
+  ],
+  "synthetic": true,
+  "paper_result_eligible": false
+}

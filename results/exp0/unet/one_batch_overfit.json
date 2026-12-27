@@ -1,0 +1,45 @@
+{
+  "steps": 120,
+  "initial": {
+    "images": 8,
+    "loss": 1.4825494289398193,
+    "background_iou": 0.47633886337280273,
+    "pipeline_iou": 0.12932200729846954,
+    "miou": 0.30283043533563614,
+    "valid_pixels": 131072,
+    "pipeline_gt_pixels": 19144,
+    "pipeline_union_pixels": 73143,
+    "pipeline_pred_pixels": 63458,
+    "psnr_db": null,
+    "ssim": null,
+    "mean_tx_power": null,
+    "forward_ms_per_image": 2.2351874940795824
+  },
+  "final": {
+    "images": 8,
+    "loss": 0.11617472767829895,
+    "background_iou": 0.9805766344070435,
+    "pipeline_iou": 0.8956729769706726,
+    "miou": 0.938124805688858,
+    "valid_pixels": 131072,
+    "pipeline_gt_pixels": 19144,
+    "pipeline_union_pixels": 20915,
+    "pipeline_pred_pixels": 20504,
+    "psnr_db": null,
+    "ssim": null,
+    "mean_tx_power": null,
+    "forward_ms_per_image": 1.0206875012954697
+  },
+  "target_pipeline_iou": 0.8,
+  "passed": true,
+  "sample_ids": [
+    "Chunk2/1693574139.502",
+    "Chunk2/1693574141.304",
+    "Chunk2/1693574089.440",
+    "Chunk2/1693574033.537",
+    "Chunk2/1693574030.199",
+    "Chunk2/1693574120.311",
+    "Chunk2/1693573979.303",
+    "Chunk2/1693574175.113"
+  ]
+}

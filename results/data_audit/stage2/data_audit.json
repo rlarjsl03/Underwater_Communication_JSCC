@@ -1,0 +1,463 @@
+{
+  "type": "SUBPIPE_RANGE_SAMPLE",
+  "root": "C:\\Users\\User\\PycharmProjects\\Underwater_Communication_JSCC\\data\\SubPipe-sample",
+  "frames": 120,
+  "labelled": 120,
+  "label_histogram": {
+    "0": 411476649,
+    "1": 79242474,
+    "8388608": 2490477
+  },
+  "image_bytes": {
+    "min": 198831.0,
+    "p05": 222168.0,
+    "median": 316506.0,
+    "p95": 335983.65,
+    "p99": 364883.11,
+    "max": 380507.0,
+    "count": 120,
+    "missing_rate": 0.0
+  },
+  "local_image_gap_s": {
+    "min": 1.6679999828338623,
+    "p05": 2.743399977684021,
+    "median": 4.171000003814697,
+    "p95": 4.172000169754028,
+    "p99": 4.172000169754028,
+    "max": 4.172000169754028,
+    "count": 119,
+    "missing_rate": 0.008333333333333304
+  },
+  "pipeline_ratio": {
+    "min": 0.0,
+    "p05": 0.018359447991279976,
+    "median": 0.1803660755995017,
+    "p95": 0.24505145885238241,
+    "p99": 0.26499497090080976,
+    "max": 0.27696760160386175,
+    "count": 120,
+    "missing_rate": 0.0
+  },
+  "telemetry_tolerance_s": 0.3,
+  "original_chunks": [
+    "Chunk2"
+  ],
+  "split": {
+    "status": "READY",
+    "groups": {
+      "test": [
+        "TimeBlock4"
+      ],
+      "val": [
+        "TimeBlock3"
+      ],
+      "train": [
+        "TimeBlock0",
+        "TimeBlock1",
+        "TimeBlock2"
+      ]
+    },
+    "counts": {
+      "train": 71,
+      "excluded": 2,
+      "val": 23,
+      "test": 24
+    },
+    "gap_s": 5.0,
+    "leakage_check": "SHA-256 file and decoded RGB pixel hashes, and shared-clock frame separation",
+    "exclusion_priority": "test, then validation, then training",
+    "time_block_boundaries_s": [
+      1693573934.247,
+      1693574024.3588,
+      1693574114.4706,
+      1693574204.5824,
+      1693574294.6942,
+      1693574384.806
+    ]
+  },
+  "manifest_sha256": "59691aede6ec842dccfff22124504bbf2ecdaf0e0bd6ab43aaecba5276fd21e1",
+  "orphan_labels": [],
+  "split_leakage_checks": [
+    {
+      "left": "train",
+      "right": "val",
+      "left_images": 71,
+      "right_images": 23,
+      "common_groups": 0,
+      "duplicate_file_hashes": 0,
+      "duplicate_rgb_pixel_hashes": 0,
+      "closest_timestamp_gap_s": 7.608999967575073,
+      "required_gap_s": 5.0,
+      "status": "PASS"
+    },
+    {
+      "left": "train",
+      "right": "test",
+      "left_images": 71,
+      "right_images": 24,
+      "common_groups": 0,
+      "duplicate_file_hashes": 0,
+      "duplicate_rgb_pixel_hashes": 0,
+      "closest_timestamp_gap_s": 99.28999996185303,
+      "required_gap_s": 5.0,
+      "status": "PASS"
+    },
+    {
+      "left": "val",
+      "right": "test",
+      "left_images": 23,
+      "right_images": 24,
+      "common_groups": 0,
+      "duplicate_file_hashes": 0,
+      "duplicate_rgb_pixel_hashes": 0,
+      "closest_timestamp_gap_s": 7.509999990463257,
+      "required_gap_s": 5.0,
+      "status": "PASS"
+    }
+  ],
+  "telemetry_alignment": [
+    {
+      "source": "SubPipeMini/DATA/Depth.csv",
+      "source_chunk": "Chunk2",
+      "sensor": "Depth",
+      "source_time_basis": "SUBPIPE_CAMERA_ALIGNED_INTERPOLATION",
+      "method_source": "https://publications.rwth-aachen.de/record/980063/files/980063.pdf#page=3",
+      "provenance": "DERIVED",
+      "csv_rows": 16170,
+      "valid_timestamp_rows": 16170,
+      "distinct_export_timestamps": 16170,
+      "export_median_interval_s": 0.033374786376953125,
+      "native_sensor_interval_provenance": "UNAVAILABLE",
+      "audited_frames": 120,
+      "image_key_matches": 120,
+      "nearest_timestamp_matches": 0,
+      "missing_matches": 0,
+      "match_missing_rate": 0.0,
+      "median_abs_export_timestamp_delta_ms": 0.26214122772216797,
+      "p95_abs_export_timestamp_delta_ms": 0.4646062850952148,
+      "max_abs_export_timestamp_delta_ms": 0.499725341796875,
+      "tolerance_s": 0.3,
+      "timestamp_delta_definition": "Camera filename timestamp versus exported CSV timestamp"
+    },
+    {
+      "source": "SubPipeMini/DATA/Altitude.csv",
+      "source_chunk": "Chunk2",
+      "sensor": "Altitude",
+      "source_time_basis": "SUBPIPE_CAMERA_ALIGNED_INTERPOLATION",
+      "method_source": "https://publications.rwth-aachen.de/record/980063/files/980063.pdf#page=3",
+      "provenance": "DERIVED",
+      "csv_rows": 16170,
+      "valid_timestamp_rows": 16170,
+      "distinct_export_timestamps": 16170,
+      "export_median_interval_s": 0.033374786376953125,
+      "native_sensor_interval_provenance": "UNAVAILABLE",
+      "audited_frames": 120,
+      "image_key_matches": 120,
+      "nearest_timestamp_matches": 0,
+      "missing_matches": 0,
+      "match_missing_rate": 0.0,
+      "median_abs_export_timestamp_delta_ms": 0.26214122772216797,
+      "p95_abs_export_timestamp_delta_ms": 0.4646062850952148,
+      "max_abs_export_timestamp_delta_ms": 0.499725341796875,
+      "tolerance_s": 0.3,
+      "timestamp_delta_definition": "Camera filename timestamp versus exported CSV timestamp"
+    },
+    {
+      "source": "SubPipeMini/DATA/EstimatedState.csv",
+      "source_chunk": "Chunk2",
+      "sensor": "EstimatedState",
+      "source_time_basis": "SUBPIPE_CAMERA_ALIGNED_INTERPOLATION",
+      "method_source": "https://publications.rwth-aachen.de/record/980063/files/980063.pdf#page=3",
+      "provenance": "DERIVED",
+      "csv_rows": 16170,
+      "valid_timestamp_rows": 16170,
+      "distinct_export_timestamps": 16170,
+      "export_median_interval_s": 0.033374786376953125,
+      "native_sensor_interval_provenance": "UNAVAILABLE",
+      "audited_frames": 120,
+      "image_key_matches": 120,
+      "nearest_timestamp_matches": 0,
+      "missing_matches": 0,
+      "match_missing_rate": 0.0,
+      "median_abs_export_timestamp_delta_ms": 0.26214122772216797,
+      "p95_abs_export_timestamp_delta_ms": 0.4646062850952148,
+      "max_abs_export_timestamp_delta_ms": 0.499725341796875,
+      "tolerance_s": 0.3,
+      "timestamp_delta_definition": "Camera filename timestamp versus exported CSV timestamp"
+    },
+    {
+      "source": "SubPipeMini/DATA/Temperature.csv",
+      "source_chunk": "Chunk2",
+      "sensor": "Temperature",
+      "source_time_basis": "SUBPIPE_CAMERA_ALIGNED_INTERPOLATION",
+      "method_source": "https://publications.rwth-aachen.de/record/980063/files/980063.pdf#page=3",
+      "provenance": "DERIVED",
+      "csv_rows": 16170,
+      "valid_timestamp_rows": 16170,
+      "distinct_export_timestamps": 16170,
+      "export_median_interval_s": 0.033374786376953125,
+      "native_sensor_interval_provenance": "UNAVAILABLE",
+      "audited_frames": 120,
+      "image_key_matches": 120,
+      "nearest_timestamp_matches": 0,
+      "missing_matches": 0,
+      "match_missing_rate": 0.0,
+      "median_abs_export_timestamp_delta_ms": 0.26214122772216797,
+      "p95_abs_export_timestamp_delta_ms": 0.4646062850952148,
+      "max_abs_export_timestamp_delta_ms": 0.499725341796875,
+      "tolerance_s": 0.3,
+      "timestamp_delta_definition": "Camera filename timestamp versus exported CSV timestamp"
+    },
+    {
+      "source": "SubPipeMini/DATA/WaterVelocity.csv",
+      "source_chunk": "Chunk2",
+      "sensor": "WaterVelocity",
+      "source_time_basis": "SUBPIPE_CAMERA_ALIGNED_INTERPOLATION",
+      "method_source": "https://publications.rwth-aachen.de/record/980063/files/980063.pdf#page=3",
+      "provenance": "DERIVED",
+      "csv_rows": 16170,
+      "valid_timestamp_rows": 16170,
+      "distinct_export_timestamps": 16170,
+      "export_median_interval_s": 0.033374786376953125,
+      "native_sensor_interval_provenance": "UNAVAILABLE",
+      "audited_frames": 120,
+      "image_key_matches": 120,
+      "nearest_timestamp_matches": 0,
+      "missing_matches": 0,
+      "match_missing_rate": 0.0,
+      "median_abs_export_timestamp_delta_ms": 0.26214122772216797,
+      "p95_abs_export_timestamp_delta_ms": 0.4646062850952148,
+      "max_abs_export_timestamp_delta_ms": 0.499725341796875,
+      "tolerance_s": 0.3,
+      "timestamp_delta_definition": "Camera filename timestamp versus exported CSV timestamp"
+    },
+    {
+      "source": "SubPipeMini/DATA/Pressure.csv",
+      "source_chunk": "Chunk2",
+      "sensor": "Pressure",
+      "source_time_basis": "SUBPIPE_CAMERA_ALIGNED_INTERPOLATION",
+      "method_source": "https://publications.rwth-aachen.de/record/980063/files/980063.pdf#page=3",
+      "provenance": "DERIVED",
+      "csv_rows": 16170,
+      "valid_timestamp_rows": 16170,
+      "distinct_export_timestamps": 16170,
+      "export_median_interval_s": 0.033374786376953125,
+      "native_sensor_interval_provenance": "UNAVAILABLE",
+      "audited_frames": 120,
+      "image_key_matches": 120,
+      "nearest_timestamp_matches": 0,
+      "missing_matches": 0,
+      "match_missing_rate": 0.0,
+      "median_abs_export_timestamp_delta_ms": 0.26214122772216797,
+      "p95_abs_export_timestamp_delta_ms": 0.4646062850952148,
+      "max_abs_export_timestamp_delta_ms": 0.499725341796875,
+      "tolerance_s": 0.3,
+      "timestamp_delta_definition": "Camera filename timestamp versus exported CSV timestamp"
+    }
+  ],
+  "overlay_sample": "Chunk2/1693573935.916",
+  "acquisition": {
+    "source": "https://zenodo.org/record/12666132/files/SubPipeMini.zip",
+    "doi": "10.5281/zenodo.12666132",
+    "archive_bytes": 6078303615,
+    "range_bytes_requested_this_run": 8593572,
+    "size_cap_bytes": 314572800,
+    "pairs_per_chunk_requested": 24,
+    "chunks_in_archive": {
+      "DATA": {
+        "camera_entries": 16170,
+        "label_entries": 647,
+        "paired_entries": 560,
+        "camera_example": [
+          "1693573934.247",
+          "1693573934.280"
+        ],
+        "mask_example": [
+          "1693573934.247",
+          "1693573935.081"
+        ],
+        "cam0_span_s": 539.6370000839233,
+        "cam0_median_gap_s": 0.03299999237060547
+      }
+    },
+    "time_blocks": {
+      "boundaries_s": [
+        1693573934.247,
+        1693574024.3588,
+        1693574114.4706,
+        1693574204.5824,
+        1693574294.6942,
+        1693574384.806
+      ],
+      "paired_counts": [
+        113,
+        112,
+        115,
+        112,
+        108
+      ]
+    },
+    "sampling": "midpoints of equal-count bins in each original Chunk or controlled time block",
+    "failed": []
+  },
+  "telemetry": [
+    {
+      "chunk": "DATA",
+      "path": "SubPipeMini/DATA/Depth.csv",
+      "fields": {
+        "value": "m"
+      },
+      "headers": {
+        "image": "image",
+        "timestamp": "timestamp",
+        " value (m)": "value"
+      },
+      "time_field": "timestamp",
+      "source_chunks": [
+        "Chunk2"
+      ],
+      "time_basis": "SUBPIPE_CAMERA_ALIGNED_INTERPOLATION",
+      "rows": 16170,
+      "timestamp_rows": 16170
+    },
+    {
+      "chunk": "DATA",
+      "path": "SubPipeMini/DATA/Altitude.csv",
+      "fields": {
+        "dvl_beam_0": "m",
+        "dvl_beam_1": "m",
+        "dvl_beam_2": "m",
+        "dvl_beam_3": "m",
+        "dvl_filtered": "unknown"
+      },
+      "headers": {
+        "image": "image",
+        "timestamp": "timestamp",
+        " DVL - Beam 0 (m)": "dvl_beam_0",
+        " DVL - Beam 1 (m)": "dvl_beam_1",
+        " DVL - Beam 2 (m)": "dvl_beam_2",
+        " DVL - Beam 3 (m)": "dvl_beam_3",
+        " DVL Filtered": "dvl_filtered"
+      },
+      "time_field": "timestamp",
+      "source_chunks": [
+        "Chunk2"
+      ],
+      "time_basis": "SUBPIPE_CAMERA_ALIGNED_INTERPOLATION",
+      "rows": 16170,
+      "timestamp_rows": 16170
+    },
+    {
+      "chunk": "DATA",
+      "path": "SubPipeMini/DATA/EstimatedState.csv",
+      "fields": {
+        "x": "m",
+        "y": "m",
+        "z": "m",
+        "phi": "rad",
+        "theta": "rad",
+        "psi": "rad",
+        "u": "m/s",
+        "v": "m/s",
+        "w": "m/s",
+        "vx": "m/s",
+        "vy": "m/s",
+        "vz": "m/s",
+        "p": "rad/s",
+        "q": "rad/s",
+        "r": "rad/s",
+        "depth": "m",
+        "alt": "m"
+      },
+      "headers": {
+        "image": "image",
+        "timestamp": "timestamp",
+        " x (m)": "x",
+        " y (m)": "y",
+        " z (m)": "z",
+        " phi (rad)": "phi",
+        " theta (rad)": "theta",
+        " psi (rad)": "psi",
+        " u (m/s)": "u",
+        " v (m/s)": "v",
+        " w (m/s)": "w",
+        " vx (m/s)": "vx",
+        " vy (m/s)": "vy",
+        " vz (m/s)": "vz",
+        " p (rad/s)": "p",
+        " q (rad/s)": "q",
+        " r (rad/s)": "r",
+        " depth (m)": "depth",
+        " alt (m)": "alt"
+      },
+      "time_field": "timestamp",
+      "source_chunks": [
+        "Chunk2"
+      ],
+      "time_basis": "SUBPIPE_CAMERA_ALIGNED_INTERPOLATION",
+      "rows": 16170,
+      "timestamp_rows": 16170
+    },
+    {
+      "chunk": "DATA",
+      "path": "SubPipeMini/DATA/Temperature.csv",
+      "fields": {
+        "value": "°C"
+      },
+      "headers": {
+        "image": "image",
+        "timestamp": "timestamp",
+        " value (°c)": "value"
+      },
+      "time_field": "timestamp",
+      "source_chunks": [
+        "Chunk2"
+      ],
+      "time_basis": "SUBPIPE_CAMERA_ALIGNED_INTERPOLATION",
+      "rows": 16170,
+      "timestamp_rows": 16170
+    },
+    {
+      "chunk": "DATA",
+      "path": "SubPipeMini/DATA/WaterVelocity.csv",
+      "fields": {
+        "x": "m/s",
+        "y": "m/s",
+        "z": "m/s"
+      },
+      "headers": {
+        "image": "image",
+        "timestamp": "timestamp",
+        " x (m/s)": "x",
+        " y (m/s)": "y",
+        " z (m/s)": "z"
+      },
+      "time_field": "timestamp",
+      "source_chunks": [
+        "Chunk2"
+      ],
+      "time_basis": "SUBPIPE_CAMERA_ALIGNED_INTERPOLATION",
+      "rows": 16170,
+      "timestamp_rows": 16170
+    },
+    {
+      "chunk": "DATA",
+      "path": "SubPipeMini/DATA/Pressure.csv",
+      "fields": {
+        "value": "hpa"
+      },
+      "headers": {
+        "image": "image",
+        "timestamp": "timestamp",
+        " value (hpa)": "value"
+      },
+      "time_field": "timestamp",
+      "source_chunks": [
+        "Chunk2"
+      ],
+      "time_basis": "SUBPIPE_CAMERA_ALIGNED_INTERPOLATION",
+      "rows": 16170,
+      "timestamp_rows": 16170
+    }
+  ]
+}

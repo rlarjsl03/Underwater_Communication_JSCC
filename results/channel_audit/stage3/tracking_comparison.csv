@@ -1,0 +1,3 @@
+processing,receiver_index,delay_bin_count,mean_tap_energy,rms_delay_median_s,doppler_rms_equal_welch_hz,provenance
+stored_h_hat,0,176,0.3966826355497768,7.694288908716443e-05,0.2888470597669876,DERIVED
+official_unpack,0,197,0.39472572789513644,7.676128498812844e-05,2.4705510797243915,DERIVED

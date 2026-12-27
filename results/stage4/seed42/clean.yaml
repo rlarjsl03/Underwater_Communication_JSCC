@@ -1,0 +1,20 @@
+dataset:
+  root: data/SubPipe-sample
+  manifest: results/data_audit/stage2/split_manifest.csv
+  label_mapping: results/data_audit/stage2/label_mapping.json
+  type: SUBPIPE_RANGE_SAMPLE
+  augment: true
+output_root: results/stage4/seed42/clean
+task_architecture: unet
+seed: 42
+device: auto
+cpu_threads: 4
+workers: 0
+batch_size: 8
+epochs: 24
+learning_rate: 0.002
+foreground_weight: 2.0
+one_batch_overfit:
+  steps: 120
+  learning_rate: 0.003
+  pipeline_iou_threshold: 0.8

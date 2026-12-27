@@ -1,0 +1,10 @@
+priority,message,representation_bytes,unit,cadence_s,provenance,limitations,cadence_provenance,channel_uses,assumed_symbol_rate_sps,payload_duration_s
+P1,Cam0 compressed file,316506.0,bytes,4.171000003814697,DERIVED,Cadence uses locally available Cam0 timestamps,,,,
+P1,Native RGB8,12330240.0,bytes,4.171000003814697,DERIVED,Cadence uses locally available Cam0 timestamps,,,,
+P3,PNG reference label,14662.0,bytes,,DERIVED,Cadence uses locally available Cam0 timestamps,,,,
+P0,DATA/Depth,12,bytes,0.033374786376953125,ASSUMED,"Timestamp64 + float32 per field. Cadence is that of exported rows; native sensor sampling, headers, and FEC are outside this estimate.",DERIVED,,,
+P0,DATA/Altitude,28,bytes,0.033374786376953125,ASSUMED,"Timestamp64 + float32 per field. Cadence is that of exported rows; native sensor sampling, headers, and FEC are outside this estimate.",DERIVED,,,
+P0,DATA/EstimatedState,76,bytes,0.033374786376953125,ASSUMED,"Timestamp64 + float32 per field. Cadence is that of exported rows; native sensor sampling, headers, and FEC are outside this estimate.",DERIVED,,,
+P1,128×128 RGB float32 model input,196608,bytes,,CONTROLLED,,,,,
+P2,"Semantic feature [64,16,16] float32",65536,bytes,,CONTROLLED,,,,,
+P2,Encoded packet [k] complex64 buffer,8192,bytes,,ASSUMED,"Buffer bytes are in-memory I/Q. Duration excludes transport, pilot, guard and filter overhead.",,1024,2000.0,0.512

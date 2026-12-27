@@ -1,0 +1,71 @@
+{
+  "experiment_name": "EXP-0 Basic AWGN validation",
+  "baseline_label": "Simplified DeepJSCC Baseline",
+  "model": {
+    "class": "ConvDeepJSCC",
+    "image_resolution": [
+      128,
+      128
+    ],
+    "channel_uses_complex": 1024
+  },
+  "data": {
+    "dataset": "synthetic_smoke_only",
+    "data_root": "data/SUIM/train_val/images",
+    "synthetic": true,
+    "synthetic_results_must_not_be_reported": true,
+    "split_record": "split_manifest.json"
+  },
+  "training": {
+    "epochs": 1,
+    "batch_size": 2,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "seed": 42,
+    "deterministic_algorithms": true,
+    "best_model_criterion": "minimum validation MSE",
+    "validation_channel_seed": 42000,
+    "device": "cpu"
+  },
+  "channel": {
+    "model": "differentiable_complex_baseband",
+    "symbol_rate_symbols_per_s": 10000.0,
+    "carrier_hz": 18000.0,
+    "sound_speed_mps": 1500.0,
+    "delay_symbols": [
+      0,
+      2,
+      4,
+      5
+    ],
+    "delay_ms": [
+      0.0,
+      0.2,
+      0.4,
+      0.5
+    ],
+    "relative_path_amplitudes": [
+      1.0,
+      0.20910127602292217,
+      0.10685784448104299,
+      0.07118416230202874
+    ],
+    "noise_reference": "post-multipath finite-frame signal power",
+    "noise_generation": "complex Gaussian draw normalized per frame to exact measured SNR; normalization weakly couples finite-frame noise samples",
+    "limitations": [
+      "not a complete underwater acoustic modem",
+      "no pulse shaping, synchronization, equalization, or cross-frame ISI",
+      "no path loss or link budget",
+      "residual Doppler is narrowband phase drift without wideband time scaling"
+    ],
+    "profile_name": "awgn_baseline_with_shared_physical_metadata",
+    "parameter_origin": "mixed_metadata_and_controlled_assumption",
+    "training_mode": "awgn",
+    "training_snr_db": 10.0,
+    "residual_speed_mps": 0.0
+  },
+  "input_config": "results/parameter_analyzer/black/configs/exp0.yaml",
+  "command": "train.py --config results/parameter_analyzer/black/configs/exp0.yaml --synthetic --synthetic-count 4 --epochs 1 --batch 2 --max-images 4 --out results/smoke/analyzer_yaml",
+  "created_at_utc": "2026-11-27T20:21:12.266117+00:00"
+}

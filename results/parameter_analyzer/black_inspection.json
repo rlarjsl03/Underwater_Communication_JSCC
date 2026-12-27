@@ -1,0 +1,204 @@
+{
+  "channel": {
+    "adapter": "official_uwa_channels_python",
+    "official_library": {
+      "installed": true,
+      "version": "0.10.0",
+      "required_api": [
+        "load_channel",
+        "load_noise",
+        "replay",
+        "noisegen",
+        "unpack"
+      ],
+      "source": "https://github.com/uwa-channels/python"
+    },
+    "path": "C:\\Users\\User\\PycharmProjects\\Underwater_Communication_JSCC\\.cache\\uwa_data\\black.mat",
+    "file_size_bytes": 161710585,
+    "checksum_md5": null,
+    "keys": [
+      "#refs#",
+      "h_hat",
+      "meta",
+      "params",
+      "phi_hat",
+      "version"
+    ],
+    "fields": [
+      {
+        "field": "h_hat",
+        "present": true,
+        "shape": [
+          4569,
+          8,
+          176
+        ],
+        "dtype": "[('real', '<f8'), ('imag', '<f8')]"
+      },
+      {
+        "field": "params",
+        "present": true,
+        "shape": [
+          3
+        ],
+        "dtype": "<U8"
+      },
+      {
+        "field": "version",
+        "present": true,
+        "shape": [
+          1,
+          1
+        ],
+        "dtype": "float64"
+      },
+      {
+        "field": "phi_hat",
+        "present": true,
+        "shape": [
+          913800,
+          8
+        ],
+        "dtype": "float64"
+      },
+      {
+        "field": "theta_hat",
+        "present": false,
+        "shape": null,
+        "dtype": null
+      },
+      {
+        "field": "f_resamp",
+        "present": false,
+        "shape": null,
+        "dtype": null
+      },
+      {
+        "field": "meta",
+        "present": true,
+        "shape": [
+          17
+        ],
+        "dtype": "<U15"
+      }
+    ],
+    "valid": true,
+    "warnings": [],
+    "version": 1.0,
+    "h_hat_shape_loaded": [
+      4569,
+      8,
+      176
+    ],
+    "h_hat_dtype": "[('real', '<f8'), ('imag', '<f8')]",
+    "axis_order_loaded": [
+      "time",
+      "receiver",
+      "delay"
+    ],
+    "axis_order_matlab_file": [
+      "delay",
+      "receiver",
+      "time"
+    ],
+    "snapshot_count": 4569,
+    "receiver_count": 8,
+    "delay_tap_count": 176,
+    "fs_delay_hz": 25000.0,
+    "fs_time_hz": 125.0,
+    "carrier_hz": 18000.0,
+    "duration_s": 36.552,
+    "delay_span_s": 0.007,
+    "tracking_mode": "phi_hat",
+    "delay_drift_storage": "removed_from_h_hat_and_encoded_in_phi_hat",
+    "phase_delay_application_rule": "Use official replay/unpack once. phi_hat restores phase and delay drift; theta_hat restores phase only. Never apply either twice.",
+    "source_specification": "https://uwa-channels.github.io/docs/file_specifications/"
+  },
+  "noise": {
+    "adapter": "official_uwa_channels_python",
+    "path": "C:\\Users\\User\\PycharmProjects\\Underwater_Communication_JSCC\\.cache\\uwa_data\\black_noise.mat",
+    "file_size_bytes": 104793,
+    "checksum_md5": null,
+    "valid": true,
+    "warnings": [],
+    "keys": [
+      "Fs",
+      "R",
+      "alpha",
+      "beta",
+      "fc",
+      "version"
+    ],
+    "fields": [
+      {
+        "field": "Fs",
+        "present": true,
+        "shape": [
+          1,
+          1
+        ],
+        "dtype": "float64"
+      },
+      {
+        "field": "R",
+        "present": true,
+        "shape": [
+          1,
+          1
+        ],
+        "dtype": "float64"
+      },
+      {
+        "field": "alpha",
+        "present": true,
+        "shape": [
+          1,
+          1
+        ],
+        "dtype": "float64"
+      },
+      {
+        "field": "beta",
+        "present": true,
+        "shape": [
+          129,
+          8,
+          8
+        ],
+        "dtype": "float64"
+      },
+      {
+        "field": "fc",
+        "present": true,
+        "shape": [
+          1,
+          1
+        ],
+        "dtype": "float64"
+      },
+      {
+        "field": "version",
+        "present": true,
+        "shape": [
+          1,
+          1
+        ],
+        "dtype": "float64"
+      }
+    ],
+    "sample_rate_hz": 96000.0,
+    "bandwidth_hz": 12500.0,
+    "bandwidth_field_note": "Noise field R is bandwidth, not channel symbol rate.",
+    "alpha": 2.0,
+    "impulsiveness": "gaussian",
+    "carrier_hz": 18000.0,
+    "version": 1.0,
+    "beta_shape_stored_or_loaded": [
+      129,
+      8,
+      8
+    ],
+    "beta_dtype": "float64",
+    "source_specification": "https://uwa-channels.github.io/docs/file_specifications/"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "notes": [
+    "Generated from evaluate.py command-line defaults."
+  ],
+  "profiles": [
+    {
+      "name": "awgn",
+      "mode": "awgn"
+    }
+  ],
+  "source": "command_line",
+  "resolved_profiles": [
+    {
+      "delays_ms": [
+        0.0,
+        4.0,
+        12.0
+      ],
+      "relative_amplitudes": [
+        1.0,
+        0.55,
+        0.3
+      ],
+      "symbol_rate": 2000.0,
+      "carrier_hz": 12000.0,
+      "sound_speed_mps": 1500.0,
+      "speed_mps": 1.0,
+      "name": "awgn",
+      "mode": "awgn",
+      "resolved_channel": {
+        "model": "differentiable_complex_baseband",
+        "symbol_rate_symbols_per_s": 2000.0,
+        "carrier_hz": 12000.0,
+        "sound_speed_mps": 1500.0,
+        "delay_symbols": [
+          0,
+          8,
+          24
+        ],
+        "delay_ms": [
+          0.0,
+          4.0,
+          12.0
+        ],
+        "relative_path_amplitudes": [
+          1.0,
+          0.55,
+          0.3
+        ],
+        "noise_reference": "post-multipath finite-frame signal power",
+        "limitations": [
+          "not a complete underwater acoustic modem",
+          "no pulse shaping, synchronization, equalization, or cross-frame ISI",
+          "no path loss or link budget",
+          "residual Doppler is narrowband phase drift without wideband time scaling"
+        ]
+      }
+    }
+  ],
+  "initial_values_are_measured": false
+}

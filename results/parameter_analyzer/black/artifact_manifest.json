@@ -1,0 +1,19 @@
+{
+  "output_directory": "C:\\Users\\User\\PycharmProjects\\Underwater_Communication_JSCC\\results\\parameter_analyzer\\black",
+  "statistics_json": "channel_parameter_statistics.json",
+  "statistics_csv": "channel_parameter_statistics.csv",
+  "delay_snapshot_csv": "delay_snapshot_metrics.csv",
+  "recommendation_report": "recommendation_report.md",
+  "experiment_configs": "configs/",
+  "reproducibility_report": "reproducibility_report.md",
+  "figures": [
+    "cir_time_delay.png",
+    "pdp.png",
+    "rms_delay_distribution.png",
+    "channel_variation.png",
+    "doppler_spectrum.png",
+    "temporal_correlation.png",
+    "unpacked_cir_time_delay.png",
+    "noise_psd.png"
+  ]
+}

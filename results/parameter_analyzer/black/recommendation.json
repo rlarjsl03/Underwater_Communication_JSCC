@@ -1,0 +1,274 @@
+{
+  "schema_version": 1,
+  "measured_data_available": true,
+  "profiles": [
+    {
+      "name": "awgn_baseline",
+      "label": "AWGN Baseline",
+      "backend": "starter_differentiable",
+      "mode": "awgn",
+      "snr_sweep_db": [
+        0.0,
+        5.0,
+        10.0,
+        15.0,
+        20.0
+      ],
+      "training_snr_db": 10.0,
+      "snr_origin": "assumption",
+      "measured": false,
+      "reason": "Controlled reference required to isolate channel-model effects."
+    },
+    {
+      "name": "synthetic_multipath_fallback",
+      "label": "Synthetic Multipath Fallback",
+      "backend": "starter_differentiable",
+      "mode": "random_phase_multipath",
+      "symbol_rate": 2000.0,
+      "carrier_hz": 12000.0,
+      "delays_ms": [
+        0.0,
+        4.0,
+        12.0
+      ],
+      "relative_amplitudes": [
+        1.0,
+        0.55,
+        0.3
+      ],
+      "sound_speed_mps": 1500.0,
+      "channel_uses": [
+        1024,
+        2048,
+        4096
+      ],
+      "snr_sweep_db": [
+        0.0,
+        5.0,
+        10.0,
+        15.0,
+        20.0
+      ],
+      "measured": false,
+      "origin": "assumption",
+      "reason": "Retained only for code validation or when no measured channel is available."
+    },
+    {
+      "name": "measured_nominal_acoustic_channel",
+      "label": "Measured Nominal Acoustic Channel",
+      "backend": "official_uwa_replay",
+      "channel_file": "C:\\Users\\User\\PycharmProjects\\Underwater_Communication_JSCC\\.cache\\uwa_data\\black.mat",
+      "noise_file": "C:\\Users\\User\\PycharmProjects\\Underwater_Communication_JSCC\\.cache\\uwa_data\\black_noise.mat",
+      "carrier_hz": 18000.0,
+      "acoustic_bandwidth_hz": 12500.0,
+      "measurement_symbol_rate": 12500.0,
+      "requested_jscc_symbol_rate": 10000.0,
+      "channel_uses": [
+        1024,
+        2048,
+        4096
+      ],
+      "packet_duration_s_without_overhead": {
+        "1024": 0.1024,
+        "2048": 0.2048,
+        "4096": 0.4096
+      },
+      "snr_sweep_db": [
+        0.0,
+        5.0,
+        10.0,
+        15.0,
+        20.0
+      ],
+      "snr_origin": "assumption",
+      "measured": true,
+      "origin": "measured_calculated",
+      "delay_summary_s": {
+        "count": 36552,
+        "mean": 7.96107644125658e-05,
+        "std": 2.3313849912222154e-06,
+        "p05": 7.660184706046716e-05,
+        "median": 7.917824082011916e-05,
+        "p95": 8.462529997678939e-05,
+        "minimum": 7.530506087820299e-05,
+        "maximum": 8.730492738632235e-05,
+        "mean_ci95": [
+          7.950667738977632e-05,
+          7.973216131611216e-05
+        ],
+        "ci_method": "1-second contiguous-block bootstrap; snapshots within blocks retained"
+      },
+      "doppler_spread_rms_hz": 2.923450937797923,
+      "replay_policy": "Call official replay once on a band-limited real passband waveform. replay restores phi_hat/theta_hat/f_resamp; do not pre-apply drift or phase.",
+      "warnings": [],
+      "reason": "Uses the validated measured CIR and paired measured-noise model directly."
+    },
+    {
+      "name": "measured_channel_mismatch",
+      "label": "Measured Channel Mismatch",
+      "backend": "starter_differentiable_approximation",
+      "mode": "residual_doppler",
+      "symbol_rate": 10000.0,
+      "carrier_hz": 18000.0,
+      "delays_ms": [
+        0.0,
+        0.2,
+        0.4,
+        0.6
+      ],
+      "relative_amplitudes": [
+        1.0,
+        0.20910127602292217,
+        0.10685784448104299,
+        0.07118416230202874
+      ],
+      "channel_uses": [
+        1024,
+        2048,
+        4096
+      ],
+      "target_rms_delay_spread_s": 8.462529997678939e-05,
+      "doppler_spread_rms_hz": 2.923450937797923,
+      "origin": "measured_calculated",
+      "measured": true,
+      "approximation": true,
+      "reason": "Upper-tail (95th percentile) measured delay dispersion used as a controlled test mismatch.",
+      "warnings": [
+        "Differentiable starter taps are a PDP approximation quantized to integer symbol intervals; they are not a replacement for official measured replay.",
+        "The measured p95/median delay scaling collapsed to the nominal profile after integer-symbol quantization; the latest retained tap was moved by one additional symbol to create a resolvable controlled mismatch."
+      ]
+    },
+    {
+      "name": "measured_nominal_training_approximation",
+      "label": "Measured Nominal (Differentiable Approximation)",
+      "backend": "starter_differentiable",
+      "mode": "random_phase_multipath",
+      "symbol_rate": 10000.0,
+      "carrier_hz": 18000.0,
+      "delays_ms": [
+        0.0,
+        0.2,
+        0.4,
+        0.5
+      ],
+      "relative_amplitudes": [
+        1.0,
+        0.20910127602292217,
+        0.10685784448104299,
+        0.07118416230202874
+      ],
+      "sound_speed_mps": 1500.0,
+      "channel_uses": [
+        1024,
+        2048,
+        4096
+      ],
+      "measured": true,
+      "approximation": true,
+      "origin": "measured_calculated",
+      "warnings": [
+        "Differentiable starter taps are a PDP approximation quantized to integer symbol intervals; they are not a replacement for official measured replay."
+      ],
+      "reason": "Enables differentiable training while preserving a compact measured-PDP approximation."
+    }
+  ],
+  "controlled_variables": {
+    "snr_sweep_db": [
+      0,
+      5,
+      10,
+      15,
+      20
+    ],
+    "training_snr_db": 10.0,
+    "snr_note": "Controlled post-channel SNR, not measured transmit SNR.",
+    "channel_uses": [
+      1024,
+      2048,
+      4096
+    ]
+  },
+  "initial_assumptions": {
+    "image_resolution": [
+      128,
+      128,
+      3
+    ],
+    "channel_uses_complex": [
+      1024,
+      2048,
+      4096
+    ],
+    "training_snr_db": 10.0,
+    "snr_sweep_db": [
+      0.0,
+      5.0,
+      10.0,
+      15.0,
+      20.0
+    ],
+    "symbol_rate_symbols_per_s": 2000.0,
+    "carrier_hz": 12000.0,
+    "multipath_delays_ms": [
+      0.0,
+      4.0,
+      12.0
+    ],
+    "relative_path_amplitudes": [
+      1.0,
+      0.55,
+      0.3
+    ],
+    "sound_speed_mps": 1500.0,
+    "origin": "assumption"
+  },
+  "initial_assumption_assessment": {
+    "carrier_frequency": {
+      "initial_hz": 12000.0,
+      "measured_center_hz": 18000.0,
+      "measured_band_edges_hz": [
+        11750.0,
+        24250.0
+      ],
+      "assessment": "The initial carrier is not the measured center. Even if it lies inside the band, official replay must use params.fc rather than overriding it."
+    },
+    "symbol_rate": {
+      "initial_symbols_per_s": 2000.0,
+      "measurement_probe_symbols_per_s": 12500.0,
+      "assessment": "A narrower JSCC waveform may fit the measured band if pulse-shaped, but it is not the probe symbol rate and changes packet duration/coherence exposure."
+    },
+    "delay_profile": {
+      "initial_max_delay_s": 0.012,
+      "measured_max_significant_delay_p95_s": 0.001,
+      "measured_rms_delay_median_s": 7.917824082011916e-05,
+      "assessment": "Initial taps are controlled assumptions and do not reproduce the measured PDP."
+    },
+    "snr": {
+      "initial_training_db": 10.0,
+      "measured_snr_db": null,
+      "assessment": "10 dB remains a controlled post-channel SNR; the files do not encode a link SNR."
+    },
+    "channel_uses": {
+      "values": [
+        1024,
+        2048,
+        4096
+      ],
+      "assessment": "Complex latent-symbol budgets, not bandwidth in Hz."
+    },
+    "path_gain": {
+      "assessment": "h_hat preserves normalized replay gain and relative receiver power; it cannot provide absolute transmission loss or a link budget."
+    },
+    "latency": {
+      "assessment": "Packet duration is channel_uses/symbol_rate before overhead. No measured end-to-end modem latency is available from CIR data."
+    }
+  },
+  "warnings": [
+    "The measurement probe rate is 12500 sym/s; the default JSCC rate is reduced to 10000 sym/s so Rs*(1+0.25) fits the 12500 Hz band."
+  ],
+  "limitations": [
+    "No profile is optimized for PSNR without actual comparable experiment results.",
+    "PDP tap reduction loses diffuse multipath and time variation.",
+    "Measured replay is evaluation-only and non-differentiable."
+  ]
+}

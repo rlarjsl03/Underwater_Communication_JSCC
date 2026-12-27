@@ -1,0 +1,17 @@
+{
+  "source": "deterministic_internal_split",
+  "seed": 42,
+  "validation_fraction_requested": 0.1,
+  "max_images_debug_limit": 4,
+  "train_count": 3,
+  "validation_count": 1,
+  "train_ids": [
+    "synthetic_00003",
+    "synthetic_00000",
+    "synthetic_00001"
+  ],
+  "validation_ids": [
+    "synthetic_00002"
+  ],
+  "test_data_used": false
+}

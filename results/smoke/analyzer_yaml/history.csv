@@ -1,0 +1,2 @@
+epoch,train_mse,val_mse,val_mse_std,val_psnr_db,val_psnr_std_db,val_ssim,val_ssim_std
+1,0.029709501812855404,0.027242640033364296,0.0,15.647507667541504,0.0,0.5793954730033875,0.0

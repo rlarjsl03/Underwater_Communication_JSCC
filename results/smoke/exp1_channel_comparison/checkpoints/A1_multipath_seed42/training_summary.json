@@ -1,0 +1,17 @@
+{
+  "status": "completed",
+  "synthetic": true,
+  "paper_result_eligible": false,
+  "best_checkpoint": "C:\\Users\\User\\PycharmProjects\\Underwater_Communication_JSCC\\results\\smoke\\exp1_channel_comparison\\checkpoints\\A1_multipath_seed42\\best.pt",
+  "best_validation": {
+    "epoch": 2,
+    "train_mse": 0.028177677520683835,
+    "val_mse": 0.026849759742617607,
+    "val_mse_std": 0.0,
+    "val_psnr_db": 15.710596084594727,
+    "val_psnr_std_db": 0.0,
+    "val_ssim": 0.5509781837463379,
+    "val_ssim_std": 0.0
+  },
+  "duration_seconds": 1.380801499937661
+}

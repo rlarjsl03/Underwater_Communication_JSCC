@@ -1,0 +1,4 @@
+left,right,left_images,right_images,common_groups,duplicate_file_hashes,duplicate_rgb_pixel_hashes,closest_timestamp_gap_s,required_gap_s,status
+train,val,71,23,0,0,0,7.608999967575073,5.0,PASS
+train,test,71,24,0,0,0,99.28999996185303,5.0,PASS
+val,test,23,24,0,0,0,7.509999990463257,5.0,PASS

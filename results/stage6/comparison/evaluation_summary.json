@@ -1,0 +1,282 @@
+{
+  "dataset": {
+    "type": "SUBPIPE_RANGE_SAMPLE",
+    "manifest_sha256": "59691aede6ec842dccfff22124504bbf2ecdaf0e0bd6ab43aaecba5276fd21e1",
+    "label_mapping_sha256": "dcff2c8e799de3e6d9b774571417ed31e42674549f4aedec16ee11ee001b2870"
+  },
+  "test_sample_ids": [
+    "Chunk2/1693574297.198",
+    "Chunk2/1693574300.535",
+    "Chunk2/1693574304.707",
+    "Chunk2/1693574308.044",
+    "Chunk2/1693574312.216",
+    "Chunk2/1693574315.554",
+    "Chunk2/1693574319.726",
+    "Chunk2/1693574323.063",
+    "Chunk2/1693574327.235",
+    "Chunk2/1693574330.572",
+    "Chunk2/1693574334.744",
+    "Chunk2/1693574338.082",
+    "Chunk2/1693574342.254",
+    "Chunk2/1693574345.591",
+    "Chunk2/1693574349.763",
+    "Chunk2/1693574353.100",
+    "Chunk2/1693574357.272",
+    "Chunk2/1693574360.610",
+    "Chunk2/1693574364.782",
+    "Chunk2/1693574368.119",
+    "Chunk2/1693574372.291",
+    "Chunk2/1693574375.628",
+    "Chunk2/1693574379.800",
+    "Chunk2/1693574383.138"
+  ],
+  "training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "training_channels": [
+    "awgn",
+    "black_surrogate"
+  ],
+  "evaluation_channels": [
+    "awgn",
+    "matched",
+    "mismatch"
+  ],
+  "k": 1024,
+  "train_snr_db": 10,
+  "test_snrs_db": [
+    0.0,
+    5.0,
+    10.0,
+    15.0,
+    20.0
+  ],
+  "evaluation_noise_seed": 29437,
+  "metrics_rows": 180,
+  "per_frame_rows": 4320,
+  "paired_rows": 240,
+  "packet_trace_rows": 48,
+  "checks_by_seed": {
+    "42": {
+      "checkpoint_validation": {
+        "image": {
+          "epoch": 21,
+          "validation_loss": 0.008569188577973324,
+          "validation_pipeline_iou": 0.07583827525377274,
+          "checkpoint_sha256": "d9b5ba342d6e4fb4211903ab8ce31fa4d9681ba4e628f50844a51a9718ebf6d3"
+        },
+        "semantic": {
+          "epoch": 22,
+          "validation_loss": 0.7665379798930624,
+          "validation_pipeline_iou": 0.5390620827674866,
+          "checkpoint_sha256": "68f9423f4f2816ae36386e8e42422019b018d3192ef1541b301450657d52e13e"
+        }
+      },
+      "stage5_awgn_metrics_equal": true,
+      "per_frame_rows": 1440
+    },
+    "43": {
+      "checkpoint_validation": {
+        "image": {
+          "epoch": 2,
+          "validation_loss": 0.011669826653340588,
+          "validation_pipeline_iou": 0.009441627189517021,
+          "checkpoint_sha256": "5d248f61fec2184ba6d59a23b625f9121902db65d328297fd5f3432c52654969"
+        },
+        "semantic": {
+          "epoch": 22,
+          "validation_loss": 0.8444822612016097,
+          "validation_pipeline_iou": 0.4988749027252197,
+          "checkpoint_sha256": "8eebad83e46446626892d45aaf191152e1ad0a9e990f7b7958b27171247a385a"
+        }
+      },
+      "stage5_awgn_metrics_equal": true,
+      "per_frame_rows": 1440
+    },
+    "44": {
+      "checkpoint_validation": {
+        "image": {
+          "epoch": 24,
+          "validation_loss": 0.012923557554250177,
+          "validation_pipeline_iou": 0.15802863240242004,
+          "checkpoint_sha256": "67571e18b2998c725dd5f92c11822bd71e1a8898dfcb2a6d16096514832f9296"
+        },
+        "semantic": {
+          "epoch": 20,
+          "validation_loss": 0.8532119937565016,
+          "validation_pipeline_iou": 0.4981164336204529,
+          "checkpoint_sha256": "65b6dc2d42315206818fa8db38d4c69ce36335c9f8f7608a55ac431b3c003a9f"
+        }
+      },
+      "stage5_awgn_metrics_equal": true,
+      "per_frame_rows": 1440
+    }
+  },
+  "channel_audit": {
+    "channel_profile": "results/channel_audit/stage3/channel_profile.json",
+    "channel_profile_sha256": "cf497b9fa248b698406732f695bf4ba50da2324155571be70ef32bade3d02880",
+    "recording_sha256": "597c2336a6e0352d665c052724a1d5dae3145c8ba82786e1882fb0bcc0deefd5",
+    "recording_checked": true,
+    "recording": "C:/Users/User/PycharmProjects/Underwater_Communication_JSCC/.cache/uwa_data/black.mat",
+    "fs_time_hz": 125.0,
+    "receiver_index": 0,
+    "windows": {
+      "train": {
+        "profile": {
+          "kind": "measured_surrogate",
+          "provenance": "DERIVED",
+          "channel_scope": "MEASURED-DERIVED SURROGATE",
+          "window": "train",
+          "recording_sha256": "597c2336a6e0352d665c052724a1d5dae3145c8ba82786e1882fb0bcc0deefd5",
+          "bank_sha256": "4d772aa8eee838d8fd8a14ba10ebdbe476d9ae5b6ee474147a2c6c80bf6eb3ea",
+          "bank_path": "results/channel_audit/surrogate_train.npz",
+          "symbol_rate_sps": 2000.0,
+          "interval_s": [
+            0.0,
+            17.768
+          ],
+          "carrier_hz": 18000.0,
+          "bandwidth_hz": 12500.0,
+          "normalized_mean_tap_power": [
+            0.4523012721777209,
+            0.5354865802516109,
+            0.012212147570668321
+          ],
+          "delays_symbols": [
+            0,
+            1,
+            2
+          ],
+          "rms_delay_spread_s_observed_median": 7.669355527376492e-05,
+          "rms_delay_spread_s_surrogate_pdp": 0.0002602090419984418,
+          "doppler_spread_hz_observed": 1.6849147103985882,
+          "time_interpolation": "Linear complex gains from unpacked CIR snapshots, per packet"
+        },
+        "snapshot_indices": [
+          0,
+          2221
+        ],
+        "audited_bank": "results/channel_audit/stage3/surrogate_train.npz",
+        "gap_before_s": null
+      },
+      "val": {
+        "profile": {
+          "kind": "measured_surrogate",
+          "provenance": "DERIVED",
+          "channel_scope": "MEASURED-DERIVED SURROGATE",
+          "window": "val",
+          "recording_sha256": "597c2336a6e0352d665c052724a1d5dae3145c8ba82786e1882fb0bcc0deefd5",
+          "bank_sha256": "dda3b19d43312139b6d1cafb1b5c9145a134aeaee1f04fae3803e94ec841033f",
+          "bank_path": "results/channel_audit/surrogate_val.npz",
+          "symbol_rate_sps": 2000.0,
+          "interval_s": [
+            18.776,
+            23.256
+          ],
+          "carrier_hz": 18000.0,
+          "bandwidth_hz": 12500.0,
+          "normalized_mean_tap_power": [
+            0.0015801815353855737,
+            0.7640478759209788,
+            0.2331671087932246,
+            0.0012048337504110987
+          ],
+          "delays_symbols": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "rms_delay_spread_s_observed_median": 7.65143021601867e-05,
+          "rms_delay_spread_s_surrogate_pdp": 0.0002149489584596803,
+          "doppler_spread_hz_observed": 1.9459484297455647,
+          "time_interpolation": "Linear complex gains from unpacked CIR snapshots, per packet"
+        },
+        "snapshot_indices": [
+          2347,
+          2907
+        ],
+        "audited_bank": "results/channel_audit/stage3/surrogate_val.npz",
+        "gap_before_s": 1.008
+      },
+      "matched": {
+        "profile": {
+          "kind": "measured_surrogate",
+          "provenance": "DERIVED",
+          "channel_scope": "MEASURED-DERIVED SURROGATE",
+          "window": "matched",
+          "recording_sha256": "597c2336a6e0352d665c052724a1d5dae3145c8ba82786e1882fb0bcc0deefd5",
+          "bank_sha256": "eb8447706e5fef0915323cc8d48262f63a2e5b956c97e3a2b97dca4a768c72d2",
+          "bank_path": "results/channel_audit/surrogate_matched.npz",
+          "symbol_rate_sps": 2000.0,
+          "interval_s": [
+            24.264,
+            28.736
+          ],
+          "carrier_hz": 18000.0,
+          "bandwidth_hz": 12500.0,
+          "normalized_mean_tap_power": [
+            0.0017236889444796695,
+            0.6191347467730758,
+            0.37480384886121515,
+            0.004337715421229255
+          ],
+          "delays_symbols": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "rms_delay_spread_s_observed_median": 7.682841540034573e-05,
+          "rms_delay_spread_s_surrogate_pdp": 0.0002490687999402528,
+          "doppler_spread_hz_observed": 1.1669459232860686,
+          "time_interpolation": "Linear complex gains from unpacked CIR snapshots, per packet"
+        },
+        "snapshot_indices": [
+          3033,
+          3592
+        ],
+        "audited_bank": "results/channel_audit/stage3/surrogate_matched.npz",
+        "gap_before_s": 1.008
+      },
+      "test": {
+        "profile": {
+          "kind": "measured_surrogate",
+          "provenance": "DERIVED",
+          "channel_scope": "MEASURED-DERIVED SURROGATE",
+          "window": "test",
+          "recording_sha256": "597c2336a6e0352d665c052724a1d5dae3145c8ba82786e1882fb0bcc0deefd5",
+          "bank_sha256": "e2ec6526c4214406609c0268ebb04d60e82f5ba80dd4dad1605d0f1ce29d7471",
+          "bank_path": "results/channel_audit/surrogate_test.npz",
+          "symbol_rate_sps": 2000.0,
+          "interval_s": [
+            29.744,
+            36.552
+          ],
+          "carrier_hz": 18000.0,
+          "bandwidth_hz": 12500.0,
+          "normalized_mean_tap_power": [
+            0.944861567905298,
+            0.05513843209470206
+          ],
+          "delays_symbols": [
+            0,
+            1
+          ],
+          "rms_delay_spread_s_observed_median": 7.715949439684625e-05,
+          "rms_delay_spread_s_surrogate_pdp": 0.0001141251346120126,
+          "doppler_spread_hz_observed": 0.38932309047568553,
+          "time_interpolation": "Linear complex gains from unpacked CIR snapshots, per packet"
+        },
+        "snapshot_indices": [
+          3718,
+          4569
+        ],
+        "audited_bank": "results/channel_audit/stage3/surrogate_test.npz",
+        "gap_before_s": 1.008
+      }
+    }
+  }
+}

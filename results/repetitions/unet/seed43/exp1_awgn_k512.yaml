@@ -1,0 +1,39 @@
+dataset:
+  root: data/SubPipe-sample
+  manifest: results/data_audit/split_manifest.csv
+  label_mapping: results/data_audit/label_mapping.json
+  type: SUBPIPE_RANGE_SAMPLE
+  augment: true
+output_root: results/exp1/k512/unet/seed43
+clean_checkpoint: results/exp0/unet/seed43/best.pt
+task_architecture: unet
+seed: 43
+validation_noise_seed: 3201
+evaluation_noise_seed: 29437
+device: auto
+cpu_threads: 4
+workers: 0
+batch_size: 8
+epochs: 24
+learning_rate: 0.0015
+foreground_weight: 2.0
+k: 512
+train_snr_db: 10
+train_channel: configs/baseline_awgn.yaml
+test_snr_db:
+- 0
+- 5
+- 10
+- 15
+- 20
+evaluation_output: results/exp1/k512/unet/seed43/evaluation
+evaluation:
+  checkpoints:
+  - training: awgn
+    model: image
+    path: results/exp1/k512/unet/seed43/image/best.pt
+  - training: awgn
+    model: semantic
+    path: results/exp1/k512/unet/seed43/semantic/best.pt
+  conditions:
+    awgn: configs/baseline_awgn.yaml

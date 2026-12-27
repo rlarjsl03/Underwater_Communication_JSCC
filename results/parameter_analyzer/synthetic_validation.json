@@ -1,0 +1,22 @@
+{
+  "synthetic": true,
+  "paper_result_eligible": false,
+  "purpose": "calculation correctness only",
+  "checks": {
+    "rms_delay": {
+      "expected_s": 0.0031746346003064412,
+      "calculated_s": 0.0031746272138046252,
+      "absolute_error_s": 7.386501816013941e-09,
+      "tolerance_s": 2.5e-05,
+      "passed": true
+    },
+    "doppler_centroid": {
+      "expected_hz": 3.0,
+      "calculated_hz": 2.999929728439431,
+      "absolute_error_hz": 7.027156056915729e-05,
+      "tolerance_hz": 0.1953125,
+      "passed": true
+    }
+  },
+  "all_passed": true
+}

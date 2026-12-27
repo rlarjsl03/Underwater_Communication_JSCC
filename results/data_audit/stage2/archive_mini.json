@@ -1,0 +1,35 @@
+{
+  "doi": "10.5281/zenodo.12666132",
+  "dataset_version": "3.0.1",
+  "source_url": "https://zenodo.org/record/12666132/files/SubPipeMini.zip",
+  "provenance": "DATASET_METADATA",
+  "archive_bytes": 6078303615,
+  "archive_entry_count": 21620,
+  "range_bytes_requested": 2951880,
+  "zip_members_extracted": 0,
+  "chunks": [
+    {
+      "archive_group": "DATA",
+      "cam0_count": 16170,
+      "pipeline_label_count": 647,
+      "exact_stem_pair_count": 560,
+      "label_without_exact_cam0": 87,
+      "cam0_first_timestamp": "1693573934.247",
+      "cam0_last_timestamp": "1693574473.884",
+      "cam0_span_s": 539.637,
+      "cam0_median_interval_ms": 33,
+      "cam0_file_bytes_total": 4977894307,
+      "cam0_file_bytes_per_s_over_archive_span": 9224523.720575128,
+      "exact_pair_registry_sha256": "d8d9b2b70f598b350e5fb4e54e467b259a36f1d33c8431afe86fc0916b66fd82",
+      "telemetry_entries": [
+        "SubPipeMini/DATA/Depth.csv",
+        "SubPipeMini/DATA/Altitude.csv",
+        "SubPipeMini/DATA/EstimatedState.csv",
+        "SubPipeMini/DATA/Pressure.csv",
+        "SubPipeMini/DATA/Temperature.csv",
+        "SubPipeMini/DATA/WaterVelocity.csv"
+      ],
+      "provenance": "DATASET_METADATA"
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "purpose": "EXP-1/2 starter evaluation from measured statistics",
+  "initial_values_are_measured": true,
+  "profiles_are_exact_measured_replay": false,
+  "notes": [
+    "These profiles are differentiable approximations for the starter.",
+    "Use experiment.measured_replay and official replay for exact measured-channel evaluation.",
+    "SNR remains a controlled post-channel sweep."
+  ],
+  "profiles": [
+    {
+      "name": "awgn",
+      "mode": "awgn",
+      "delays_ms": [
+        0.0,
+        0.2,
+        0.4,
+        0.5
+      ],
+      "relative_amplitudes": [
+        1.0,
+        0.20910127602292217,
+        0.10685784448104299,
+        0.07118416230202874
+      ],
+      "symbol_rate": 10000.0,
+      "carrier_hz": 18000.0,
+      "sound_speed_mps": 1500.0,
+      "speed_mps": 0.0,
+      "parameter_origin": "controlled_assumption_with_shared_metadata"
+    },
+    {
+      "name": "nominal_approximation",
+      "mode": "random_phase_multipath",
+      "delays_ms": [
+        0.0,
+        0.2,
+        0.4,
+        0.5
+      ],
+      "relative_amplitudes": [
+        1.0,
+        0.20910127602292217,
+        0.10685784448104299,
+        0.07118416230202874
+      ],
+      "symbol_rate": 10000.0,
+      "carrier_hz": 18000.0,
+      "sound_speed_mps": 1500.0,
+      "speed_mps": 0.0,
+      "parameter_origin": "measured_calculated_approximation"
+    },
+    {
+      "name": "delay_mismatch_p95",
+      "mode": "random_phase_multipath",
+      "delays_ms": [
+        0.0,
+        0.2,
+        0.4,
+        0.6
+      ],
+      "relative_amplitudes": [
+        1.0,
+        0.20910127602292217,
+        0.10685784448104299,
+        0.07118416230202874
+      ],
+      "symbol_rate": 10000.0,
+      "carrier_hz": 18000.0,
+      "sound_speed_mps": 1500.0,
+      "speed_mps": 0.0,
+      "parameter_origin": "measured_calculated_controlled_mismatch"
+    },
+    {
+      "name": "doppler_phase_drift_heuristic",
+      "mode": "residual_doppler",
+      "delays_ms": [
+        0.0,
+        0.2,
+        0.4,
+        0.5
+      ],
+      "relative_amplitudes": [
+        1.0,
+        0.20910127602292217,
+        0.10685784448104299,
+        0.07118416230202874
+      ],
+      "symbol_rate": 10000.0,
+      "carrier_hz": 18000.0,
+      "sound_speed_mps": 1500.0,
+      "speed_mps": 0.24362091148316026,
+      "parameter_origin": "measured_calculated_approximation",
+      "approximation_note": "speed=Bd*c/fc is only an effective narrowband phase-drift mapping; it is not measured platform speed."
+    }
+  ],
+  "source": "C:\\Users\\User\\PycharmProjects\\Underwater_Communication_JSCC\\results\\parameter_analyzer\\black\\configs\\exp2_profiles.yaml",
+  "resolved_profiles": [
+    {
+      "delays_ms": [
+        0.0,
+        0.2,
+        0.4,
+        0.5
+      ],
+      "relative_amplitudes": [
+        1.0,
+        0.20910127602292217,
+        0.10685784448104299,
+        0.07118416230202874
+      ],
+      "symbol_rate": 10000.0,
+      "carrier_hz": 18000.0,
+      "sound_speed_mps": 1500.0,
+      "speed_mps": 0.0,
+      "name": "awgn",
+      "mode": "awgn",
+      "parameter_origin": "controlled_assumption_with_shared_metadata",
+      "resolved_channel": {
+        "model": "differentiable_complex_baseband",
+        "symbol_rate_symbols_per_s": 10000.0,
+        "carrier_hz": 18000.0,
+        "sound_speed_mps": 1500.0,
+        "delay_symbols": [
+          0,
+          2,
+          4,
+          5
+        ],
+        "delay_ms": [
+          0.0,
+          0.2,
+          0.4,
+          0.5
+        ],
+        "relative_path_amplitudes": [
+          1.0,
+          0.20910127602292217,
+          0.10685784448104299,
+          0.07118416230202874
+        ],
+        "noise_reference": "post-multipath finite-frame signal power",
+        "noise_generation": "complex Gaussian draw normalized per frame to exact measured SNR; normalization weakly couples finite-frame noise samples",
+        "limitations": [
+          "not a complete underwater acoustic modem",
+          "no pulse shaping, synchronization, equalization, or cross-frame ISI",
+          "no path loss or link budget",
+          "residual Doppler is narrowband phase drift without wideband time scaling"
+        ]
+      }
+    },
+    {
+      "delays_ms": [
+        0.0,
+        0.2,
+        0.4,
+        0.5
+      ],
+      "relative_amplitudes": [
+        1.0,
+        0.20910127602292217,
+        0.10685784448104299,
+        0.07118416230202874
+      ],
+      "symbol_rate": 10000.0,
+      "carrier_hz": 18000.0,
+      "sound_speed_mps": 1500.0,
+      "speed_mps": 0.0,
+      "name": "nominal_approximation",
+      "mode": "random_phase_multipath",
+      "parameter_origin": "measured_calculated_approximation",
+      "resolved_channel": {
+        "model": "differentiable_complex_baseband",
+        "symbol_rate_symbols_per_s": 10000.0,
+        "carrier_hz": 18000.0,
+        "sound_speed_mps": 1500.0,
+        "delay_symbols": [
+          0,
+          2,
+          4,
+          5
+        ],
+        "delay_ms": [
+          0.0,
+          0.2,
+          0.4,
+          0.5
+        ],
+        "relative_path_amplitudes": [
+          1.0,
+          0.20910127602292217,
+          0.10685784448104299,
+          0.07118416230202874
+        ],
+        "noise_reference": "post-multipath finite-frame signal power",
+        "noise_generation": "complex Gaussian draw normalized per frame to exact measured SNR; normalization weakly couples finite-frame noise samples",
+        "limitations": [
+          "not a complete underwater acoustic modem",
+          "no pulse shaping, synchronization, equalization, or cross-frame ISI",
+          "no path loss or link budget",
+          "residual Doppler is narrowband phase drift without wideband time scaling"
+        ]
+      }
+    },
+    {
+      "delays_ms": [
+        0.0,
+        0.2,
+        0.4,
+        0.6
+      ],
+      "relative_amplitudes": [
+        1.0,
+        0.20910127602292217,
+        0.10685784448104299,
+        0.07118416230202874
+      ],
+      "symbol_rate": 10000.0,
+      "carrier_hz": 18000.0,
+      "sound_speed_mps": 1500.0,
+      "speed_mps": 0.0,
+      "name": "delay_mismatch_p95",
+      "mode": "random_phase_multipath",
+      "parameter_origin": "measured_calculated_controlled_mismatch",
+      "resolved_channel": {
+        "model": "differentiable_complex_baseband",
+        "symbol_rate_symbols_per_s": 10000.0,
+        "carrier_hz": 18000.0,
+        "sound_speed_mps": 1500.0,
+        "delay_symbols": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "delay_ms": [
+          0.0,
+          0.2,
+          0.4,
+          0.6
+        ],
+        "relative_path_amplitudes": [
+          1.0,
+          0.20910127602292217,
+          0.10685784448104299,
+          0.07118416230202874
+        ],
+        "noise_reference": "post-multipath finite-frame signal power",
+        "noise_generation": "complex Gaussian draw normalized per frame to exact measured SNR; normalization weakly couples finite-frame noise samples",
+        "limitations": [
+          "not a complete underwater acoustic modem",
+          "no pulse shaping, synchronization, equalization, or cross-frame ISI",
+          "no path loss or link budget",
+          "residual Doppler is narrowband phase drift without wideband time scaling"
+        ]
+      }
+    },
+    {
+      "delays_ms": [
+        0.0,
+        0.2,
+        0.4,
+        0.5
+      ],
+      "relative_amplitudes": [
+        1.0,
+        0.20910127602292217,
+        0.10685784448104299,
+        0.07118416230202874
+      ],
+      "symbol_rate": 10000.0,
+      "carrier_hz": 18000.0,
+      "sound_speed_mps": 1500.0,
+      "speed_mps": 0.24362091148316026,
+      "name": "doppler_phase_drift_heuristic",
+      "mode": "residual_doppler",
+      "parameter_origin": "measured_calculated_approximation",
+      "approximation_note": "speed=Bd*c/fc is only an effective narrowband phase-drift mapping; it is not measured platform speed.",
+      "resolved_channel": {
+        "model": "differentiable_complex_baseband",
+        "symbol_rate_symbols_per_s": 10000.0,
+        "carrier_hz": 18000.0,
+        "sound_speed_mps": 1500.0,
+        "delay_symbols": [
+          0,
+          2,
+          4,
+          5
+        ],
+        "delay_ms": [
+          0.0,
+          0.2,
+          0.4,
+          0.5
+        ],
+        "relative_path_amplitudes": [
+          1.0,
+          0.20910127602292217,
+          0.10685784448104299,
+          0.07118416230202874
+        ],
+        "noise_reference": "post-multipath finite-frame signal power",
+        "noise_generation": "complex Gaussian draw normalized per frame to exact measured SNR; normalization weakly couples finite-frame noise samples",
+        "limitations": [
+          "not a complete underwater acoustic modem",
+          "no pulse shaping, synchronization, equalization, or cross-frame ISI",
+          "no path loss or link budget",
+          "residual Doppler is narrowband phase drift without wideband time scaling"
+        ]
+      }
+    }
+  ],
+  "exact_measured_replay": false
+}

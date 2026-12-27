@@ -1,0 +1,23 @@
+dataset:
+  root: data/SubPipe-sample
+  manifest: results/data_audit/split_manifest.csv
+  label_mapping: results/data_audit/label_mapping.json
+  type: SUBPIPE_RANGE_SAMPLE
+  augment: true
+output_root: results/exp0
+seed: 42
+device: auto
+cpu_threads: 4
+workers: 0
+batch_size: 8
+epochs: 24
+learning_rate: 0.002
+foreground_weight: 2.0
+one_batch_overfit:
+  steps: 200
+  learning_rate: 0.003
+  pipeline_iou_threshold: 0.8
+dataset_identity:
+  type: SUBPIPE_RANGE_SAMPLE
+  manifest_sha256: 59691aede6ec842dccfff22124504bbf2ecdaf0e0bd6ab43aaecba5276fd21e1
+  label_mapping_sha256: dcff2c8e799de3e6d9b774571417ed31e42674549f4aedec16ee11ee001b2870

@@ -1,0 +1,581 @@
+scope: MEASURED-DERIVED SURROGATE
+disabled_replay: true
+source_channel: black
+source_recording_sha256: 597c2336a6e0352d665c052724a1d5dae3145c8ba82786e1882fb0bcc0deefd5
+computed_candidate_checks: &id001
+  512:
+    hypothetical_occupied_bandwidth_hz: 2500.0
+    passband_hz:
+    - 16750.0
+    - 19250.0
+    hypothetical_rrc_rolloff: 0.25
+    hypothetical_passband_sample_rate_hz: 96000.0
+    payload_s: 0.256
+    guard_symbols: 2
+    minimum_delay_guard_symbols: 2
+    surrogate_delay_symbols: 2
+    payload_plus_guard_s: 0.257
+    band_fits: true
+    sample_rate_fits: true
+    guard_fits: true
+    record_window_fits: true
+    packet_to_coherence_ratio: 2.6666666666666665
+    provenance: ASSUMED
+    candidate_fits: true
+  1024:
+    hypothetical_occupied_bandwidth_hz: 2500.0
+    passband_hz:
+    - 16750.0
+    - 19250.0
+    hypothetical_rrc_rolloff: 0.25
+    hypothetical_passband_sample_rate_hz: 96000.0
+    payload_s: 0.512
+    guard_symbols: 2
+    minimum_delay_guard_symbols: 2
+    surrogate_delay_symbols: 2
+    payload_plus_guard_s: 0.513
+    band_fits: true
+    sample_rate_fits: true
+    guard_fits: true
+    record_window_fits: true
+    packet_to_coherence_ratio: 5.333333333333333
+    provenance: ASSUMED
+    candidate_fits: true
+  2048:
+    hypothetical_occupied_bandwidth_hz: 2500.0
+    passband_hz:
+    - 16750.0
+    - 19250.0
+    hypothetical_rrc_rolloff: 0.25
+    hypothetical_passband_sample_rate_hz: 96000.0
+    payload_s: 1.024
+    guard_symbols: 2
+    minimum_delay_guard_symbols: 2
+    surrogate_delay_symbols: 2
+    payload_plus_guard_s: 1.025
+    band_fits: true
+    sample_rate_fits: true
+    guard_fits: true
+    record_window_fits: true
+    packet_to_coherence_ratio: 10.666666666666666
+    provenance: ASSUMED
+    candidate_fits: true
+window_candidate_checks:
+  train:
+    train_selected_guard: *id001
+    post_audit_envelope_guard:
+      512:
+        hypothetical_occupied_bandwidth_hz: 2500.0
+        passband_hz:
+        - 16750.0
+        - 19250.0
+        hypothetical_rrc_rolloff: 0.25
+        hypothetical_passband_sample_rate_hz: 96000.0
+        payload_s: 0.256
+        guard_symbols: 3
+        minimum_delay_guard_symbols: 2
+        surrogate_delay_symbols: 2
+        payload_plus_guard_s: 0.2575
+        band_fits: true
+        sample_rate_fits: true
+        guard_fits: true
+        record_window_fits: true
+        packet_to_coherence_ratio: 2.6666666666666665
+        provenance: ASSUMED
+        candidate_fits: true
+      1024:
+        hypothetical_occupied_bandwidth_hz: 2500.0
+        passband_hz:
+        - 16750.0
+        - 19250.0
+        hypothetical_rrc_rolloff: 0.25
+        hypothetical_passband_sample_rate_hz: 96000.0
+        payload_s: 0.512
+        guard_symbols: 3
+        minimum_delay_guard_symbols: 2
+        surrogate_delay_symbols: 2
+        payload_plus_guard_s: 0.5135
+        band_fits: true
+        sample_rate_fits: true
+        guard_fits: true
+        record_window_fits: true
+        packet_to_coherence_ratio: 5.333333333333333
+        provenance: ASSUMED
+        candidate_fits: true
+      2048:
+        hypothetical_occupied_bandwidth_hz: 2500.0
+        passband_hz:
+        - 16750.0
+        - 19250.0
+        hypothetical_rrc_rolloff: 0.25
+        hypothetical_passband_sample_rate_hz: 96000.0
+        payload_s: 1.024
+        guard_symbols: 3
+        minimum_delay_guard_symbols: 2
+        surrogate_delay_symbols: 2
+        payload_plus_guard_s: 1.0255
+        band_fits: true
+        sample_rate_fits: true
+        guard_fits: true
+        record_window_fits: true
+        packet_to_coherence_ratio: 10.666666666666666
+        provenance: ASSUMED
+        candidate_fits: true
+  val:
+    train_selected_guard:
+      512:
+        hypothetical_occupied_bandwidth_hz: 2500.0
+        passband_hz:
+        - 16750.0
+        - 19250.0
+        hypothetical_rrc_rolloff: 0.25
+        hypothetical_passband_sample_rate_hz: 96000.0
+        payload_s: 0.256
+        guard_symbols: 2
+        minimum_delay_guard_symbols: 3
+        surrogate_delay_symbols: 3
+        payload_plus_guard_s: 0.257
+        band_fits: true
+        sample_rate_fits: true
+        guard_fits: false
+        record_window_fits: true
+        packet_to_coherence_ratio: 3.2
+        provenance: ASSUMED
+        candidate_fits: false
+      1024:
+        hypothetical_occupied_bandwidth_hz: 2500.0
+        passband_hz:
+        - 16750.0
+        - 19250.0
+        hypothetical_rrc_rolloff: 0.25
+        hypothetical_passband_sample_rate_hz: 96000.0
+        payload_s: 0.512
+        guard_symbols: 2
+        minimum_delay_guard_symbols: 3
+        surrogate_delay_symbols: 3
+        payload_plus_guard_s: 0.513
+        band_fits: true
+        sample_rate_fits: true
+        guard_fits: false
+        record_window_fits: true
+        packet_to_coherence_ratio: 6.4
+        provenance: ASSUMED
+        candidate_fits: false
+      2048:
+        hypothetical_occupied_bandwidth_hz: 2500.0
+        passband_hz:
+        - 16750.0
+        - 19250.0
+        hypothetical_rrc_rolloff: 0.25
+        hypothetical_passband_sample_rate_hz: 96000.0
+        payload_s: 1.024
+        guard_symbols: 2
+        minimum_delay_guard_symbols: 3
+        surrogate_delay_symbols: 3
+        payload_plus_guard_s: 1.025
+        band_fits: true
+        sample_rate_fits: true
+        guard_fits: false
+        record_window_fits: true
+        packet_to_coherence_ratio: 12.8
+        provenance: ASSUMED
+        candidate_fits: false
+    post_audit_envelope_guard:
+      512:
+        hypothetical_occupied_bandwidth_hz: 2500.0
+        passband_hz:
+        - 16750.0
+        - 19250.0
+        hypothetical_rrc_rolloff: 0.25
+        hypothetical_passband_sample_rate_hz: 96000.0
+        payload_s: 0.256
+        guard_symbols: 3
+        minimum_delay_guard_symbols: 3
+        surrogate_delay_symbols: 3
+        payload_plus_guard_s: 0.2575
+        band_fits: true
+        sample_rate_fits: true
+        guard_fits: true
+        record_window_fits: true
+        packet_to_coherence_ratio: 3.2
+        provenance: ASSUMED
+        candidate_fits: true
+      1024:
+        hypothetical_occupied_bandwidth_hz: 2500.0
+        passband_hz:
+        - 16750.0
+        - 19250.0
+        hypothetical_rrc_rolloff: 0.25
+        hypothetical_passband_sample_rate_hz: 96000.0
+        payload_s: 0.512
+        guard_symbols: 3
+        minimum_delay_guard_symbols: 3
+        surrogate_delay_symbols: 3
+        payload_plus_guard_s: 0.5135
+        band_fits: true
+        sample_rate_fits: true
+        guard_fits: true
+        record_window_fits: true
+        packet_to_coherence_ratio: 6.4
+        provenance: ASSUMED
+        candidate_fits: true
+      2048:
+        hypothetical_occupied_bandwidth_hz: 2500.0
+        passband_hz:
+        - 16750.0
+        - 19250.0
+        hypothetical_rrc_rolloff: 0.25
+        hypothetical_passband_sample_rate_hz: 96000.0
+        payload_s: 1.024
+        guard_symbols: 3
+        minimum_delay_guard_symbols: 3
+        surrogate_delay_symbols: 3
+        payload_plus_guard_s: 1.0255
+        band_fits: true
+        sample_rate_fits: true
+        guard_fits: true
+        record_window_fits: true
+        packet_to_coherence_ratio: 12.8
+        provenance: ASSUMED
+        candidate_fits: true
+  matched:
+    train_selected_guard:
+      512:
+        hypothetical_occupied_bandwidth_hz: 2500.0
+        passband_hz:
+        - 16750.0
+        - 19250.0
+        hypothetical_rrc_rolloff: 0.25
+        hypothetical_passband_sample_rate_hz: 96000.0
+        payload_s: 0.256
+        guard_symbols: 2
+        minimum_delay_guard_symbols: 3
+        surrogate_delay_symbols: 3
+        payload_plus_guard_s: 0.257
+        band_fits: true
+        sample_rate_fits: true
+        guard_fits: false
+        record_window_fits: true
+        packet_to_coherence_ratio: 2.6666666666666665
+        provenance: ASSUMED
+        candidate_fits: false
+      1024:
+        hypothetical_occupied_bandwidth_hz: 2500.0
+        passband_hz:
+        - 16750.0
+        - 19250.0
+        hypothetical_rrc_rolloff: 0.25
+        hypothetical_passband_sample_rate_hz: 96000.0
+        payload_s: 0.512
+        guard_symbols: 2
+        minimum_delay_guard_symbols: 3
+        surrogate_delay_symbols: 3
+        payload_plus_guard_s: 0.513
+        band_fits: true
+        sample_rate_fits: true
+        guard_fits: false
+        record_window_fits: true
+        packet_to_coherence_ratio: 5.333333333333333
+        provenance: ASSUMED
+        candidate_fits: false
+      2048:
+        hypothetical_occupied_bandwidth_hz: 2500.0
+        passband_hz:
+        - 16750.0
+        - 19250.0
+        hypothetical_rrc_rolloff: 0.25
+        hypothetical_passband_sample_rate_hz: 96000.0
+        payload_s: 1.024
+        guard_symbols: 2
+        minimum_delay_guard_symbols: 3
+        surrogate_delay_symbols: 3
+        payload_plus_guard_s: 1.025
+        band_fits: true
+        sample_rate_fits: true
+        guard_fits: false
+        record_window_fits: true
+        packet_to_coherence_ratio: 10.666666666666666
+        provenance: ASSUMED
+        candidate_fits: false
+    post_audit_envelope_guard:
+      512:
+        hypothetical_occupied_bandwidth_hz: 2500.0
+        passband_hz:
+        - 16750.0
+        - 19250.0
+        hypothetical_rrc_rolloff: 0.25
+        hypothetical_passband_sample_rate_hz: 96000.0
+        payload_s: 0.256
+        guard_symbols: 3
+        minimum_delay_guard_symbols: 3
+        surrogate_delay_symbols: 3
+        payload_plus_guard_s: 0.2575
+        band_fits: true
+        sample_rate_fits: true
+        guard_fits: true
+        record_window_fits: true
+        packet_to_coherence_ratio: 2.6666666666666665
+        provenance: ASSUMED
+        candidate_fits: true
+      1024:
+        hypothetical_occupied_bandwidth_hz: 2500.0
+        passband_hz:
+        - 16750.0
+        - 19250.0
+        hypothetical_rrc_rolloff: 0.25
+        hypothetical_passband_sample_rate_hz: 96000.0
+        payload_s: 0.512
+        guard_symbols: 3
+        minimum_delay_guard_symbols: 3
+        surrogate_delay_symbols: 3
+        payload_plus_guard_s: 0.5135
+        band_fits: true
+        sample_rate_fits: true
+        guard_fits: true
+        record_window_fits: true
+        packet_to_coherence_ratio: 5.333333333333333
+        provenance: ASSUMED
+        candidate_fits: true
+      2048:
+        hypothetical_occupied_bandwidth_hz: 2500.0
+        passband_hz:
+        - 16750.0
+        - 19250.0
+        hypothetical_rrc_rolloff: 0.25
+        hypothetical_passband_sample_rate_hz: 96000.0
+        payload_s: 1.024
+        guard_symbols: 3
+        minimum_delay_guard_symbols: 3
+        surrogate_delay_symbols: 3
+        payload_plus_guard_s: 1.0255
+        band_fits: true
+        sample_rate_fits: true
+        guard_fits: true
+        record_window_fits: true
+        packet_to_coherence_ratio: 10.666666666666666
+        provenance: ASSUMED
+        candidate_fits: true
+  test:
+    train_selected_guard:
+      512:
+        hypothetical_occupied_bandwidth_hz: 2500.0
+        passband_hz:
+        - 16750.0
+        - 19250.0
+        hypothetical_rrc_rolloff: 0.25
+        hypothetical_passband_sample_rate_hz: 96000.0
+        payload_s: 0.256
+        guard_symbols: 2
+        minimum_delay_guard_symbols: 2
+        surrogate_delay_symbols: 1
+        payload_plus_guard_s: 0.257
+        band_fits: true
+        sample_rate_fits: true
+        guard_fits: true
+        record_window_fits: true
+        packet_to_coherence_ratio: 0.46376811594202894
+        provenance: ASSUMED
+        candidate_fits: true
+      1024:
+        hypothetical_occupied_bandwidth_hz: 2500.0
+        passband_hz:
+        - 16750.0
+        - 19250.0
+        hypothetical_rrc_rolloff: 0.25
+        hypothetical_passband_sample_rate_hz: 96000.0
+        payload_s: 0.512
+        guard_symbols: 2
+        minimum_delay_guard_symbols: 2
+        surrogate_delay_symbols: 1
+        payload_plus_guard_s: 0.513
+        band_fits: true
+        sample_rate_fits: true
+        guard_fits: true
+        record_window_fits: true
+        packet_to_coherence_ratio: 0.9275362318840579
+        provenance: ASSUMED
+        candidate_fits: true
+      2048:
+        hypothetical_occupied_bandwidth_hz: 2500.0
+        passband_hz:
+        - 16750.0
+        - 19250.0
+        hypothetical_rrc_rolloff: 0.25
+        hypothetical_passband_sample_rate_hz: 96000.0
+        payload_s: 1.024
+        guard_symbols: 2
+        minimum_delay_guard_symbols: 2
+        surrogate_delay_symbols: 1
+        payload_plus_guard_s: 1.025
+        band_fits: true
+        sample_rate_fits: true
+        guard_fits: true
+        record_window_fits: true
+        packet_to_coherence_ratio: 1.8550724637681157
+        provenance: ASSUMED
+        candidate_fits: true
+    post_audit_envelope_guard:
+      512:
+        hypothetical_occupied_bandwidth_hz: 2500.0
+        passband_hz:
+        - 16750.0
+        - 19250.0
+        hypothetical_rrc_rolloff: 0.25
+        hypothetical_passband_sample_rate_hz: 96000.0
+        payload_s: 0.256
+        guard_symbols: 3
+        minimum_delay_guard_symbols: 2
+        surrogate_delay_symbols: 1
+        payload_plus_guard_s: 0.2575
+        band_fits: true
+        sample_rate_fits: true
+        guard_fits: true
+        record_window_fits: true
+        packet_to_coherence_ratio: 0.46376811594202894
+        provenance: ASSUMED
+        candidate_fits: true
+      1024:
+        hypothetical_occupied_bandwidth_hz: 2500.0
+        passband_hz:
+        - 16750.0
+        - 19250.0
+        hypothetical_rrc_rolloff: 0.25
+        hypothetical_passband_sample_rate_hz: 96000.0
+        payload_s: 0.512
+        guard_symbols: 3
+        minimum_delay_guard_symbols: 2
+        surrogate_delay_symbols: 1
+        payload_plus_guard_s: 0.5135
+        band_fits: true
+        sample_rate_fits: true
+        guard_fits: true
+        record_window_fits: true
+        packet_to_coherence_ratio: 0.9275362318840579
+        provenance: ASSUMED
+        candidate_fits: true
+      2048:
+        hypothetical_occupied_bandwidth_hz: 2500.0
+        passband_hz:
+        - 16750.0
+        - 19250.0
+        hypothetical_rrc_rolloff: 0.25
+        hypothetical_passband_sample_rate_hz: 96000.0
+        payload_s: 1.024
+        guard_symbols: 3
+        minimum_delay_guard_symbols: 2
+        surrogate_delay_symbols: 1
+        payload_plus_guard_s: 1.0255
+        band_fits: true
+        sample_rate_fits: true
+        guard_fits: true
+        record_window_fits: true
+        packet_to_coherence_ratio: 1.8550724637681157
+        provenance: ASSUMED
+        candidate_fits: true
+guard_summary:
+  train_selected_guard_symbols: 2
+  post_audit_envelope_guard_symbols: 3
+  required_guard_symbols_by_window:
+    train: 2
+    val: 3
+    matched: 3
+    test: 2
+  criterion: Max of ceil(window p95 significant delay × symbol rate) and latest retained
+    surrogate tap
+  scope: Hypothetical waveform check. The post-audit envelope uses held-out windows.
+training_snr_db_candidate: 10.0
+evaluation_snr_db_candidates:
+- 0.0
+- 5.0
+- 10.0
+- 15.0
+- 20.0
+rationale:
+- The nominal guard uses only the training window. Held-out checks use it unchanged.
+- 2000 sym/s is an experiment control inside the reported passband
+- No optimized k or SNR is inferred from the recording
+- RRC assumptions apply to a candidate waveform; the surrogate has no modem
+- Per-frame receive-SNR control removes absolute attenuation from the comparison
+profiles:
+  train:
+    kind: measured_surrogate
+    provenance: DERIVED
+    channel_scope: MEASURED-DERIVED SURROGATE
+    window: train
+    recording_sha256: 597c2336a6e0352d665c052724a1d5dae3145c8ba82786e1882fb0bcc0deefd5
+    bank_sha256: 4d772aa8eee838d8fd8a14ba10ebdbe476d9ae5b6ee474147a2c6c80bf6eb3ea
+    bank_path: results/channel_audit/stage3/surrogate_train.npz
+    symbol_rate_sps: 2000.0
+    interval_s:
+    - 0.0
+    - 17.768
+    carrier_hz: 18000.0
+    bandwidth_hz: 12500.0
+    normalized_mean_tap_power:
+    - 0.4523012721777209
+    - 0.5354865802516109
+    - 0.012212147570668321
+    delays_symbols:
+    - 0
+    - 1
+    - 2
+    rms_delay_spread_s_observed_median: 7.669355527376492e-05
+    rms_delay_spread_s_surrogate_pdp: 0.0002602090419984418
+    doppler_spread_hz_observed: 1.6849147103985882
+    time_interpolation: Linear complex gains from unpacked CIR snapshots, per packet
+  val:
+    kind: measured_surrogate
+    provenance: DERIVED
+    channel_scope: MEASURED-DERIVED SURROGATE
+    window: val
+    recording_sha256: 597c2336a6e0352d665c052724a1d5dae3145c8ba82786e1882fb0bcc0deefd5
+    bank_sha256: dda3b19d43312139b6d1cafb1b5c9145a134aeaee1f04fae3803e94ec841033f
+    bank_path: results/channel_audit/stage3/surrogate_val.npz
+    symbol_rate_sps: 2000.0
+    interval_s:
+    - 18.776
+    - 23.256
+    carrier_hz: 18000.0
+    bandwidth_hz: 12500.0
+    normalized_mean_tap_power:
+    - 0.0015801815353855737
+    - 0.7640478759209788
+    - 0.2331671087932246
+    - 0.0012048337504110987
+    delays_symbols:
+    - 0
+    - 1
+    - 2
+    - 3
+    rms_delay_spread_s_observed_median: 7.65143021601867e-05
+    rms_delay_spread_s_surrogate_pdp: 0.0002149489584596803
+    doppler_spread_hz_observed: 1.9459484297455647
+    time_interpolation: Linear complex gains from unpacked CIR snapshots, per packet
+  matched:
+    kind: measured_surrogate
+    provenance: DERIVED
+    channel_scope: MEASURED-DERIVED SURROGATE
+    window: matched
+    recording_sha256: 597c2336a6e0352d665c052724a1d5dae3145c8ba82786e1882fb0bcc0deefd5
+    bank_sha256: eb8447706e5fef0915323cc8d48262f63a2e5b956c97e3a2b97dca4a768c72d2
+    bank_path: results/channel_audit/stage3/surrogate_matched.npz
+    symbol_rate_sps: 2000.0
+    interval_s:
+    - 24.264
+    - 28.736
+    carrier_hz: 18000.0
+    bandwidth_hz: 12500.0
+    normalized_mean_tap_power:
+    - 0.0017236889444796695
+    - 0.6191347467730758
+    - 0.37480384886121515
+    - 0.004337715421229255
+    delays_symbols:
+    - 0
+    - 1
+    - 2
+    - 3
+    rms_delay_spread_s_observed_median: 7.682841540034573e-05
+    rms_delay_spread_s_surrogate_pdp: 0.0002490687999402528
+    doppler_spread_hz_observed: 1.1669459232860686
+    time_interpolation: Linear complex gains from unpacked CIR snapshots, per packet
