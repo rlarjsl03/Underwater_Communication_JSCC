@@ -1,1 +1,11 @@
+# Python bytecode and tool caches
+__pycache__/
+*.py[co]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local downloads, Matplotlib cache, and virtual environment
 /.cache/
+/.matplotlib/
+/.venv/
